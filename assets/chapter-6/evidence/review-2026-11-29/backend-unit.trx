@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="ee3d46ee-0569-46d9-91f3-4dff047ce392" name="Usuario@DESKTOP-EDKSURA 2026-11-29 21:57:52" runUser="DESKTOP-EDKSURA\Usuario" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-29T21:57:52.3357491-05:00" queuing="2026-11-29T21:57:52.3357495-05:00" start="2026-11-29T21:57:49.8079890-05:00" finish="2026-11-29T21:57:52.9055833-05:00" />
+  <TestSettings name="default" id="b7a41e5a-37c4-435b-8424-0ef230e7c4bb">
+    <Deployment runDeploymentRoot="Usuario_DESKTOP-EDKSURA_2026-11-29_21_57_52" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="cbff8b66-2ff8-4624-901d-e18ed2716d03" testId="8dc36bd9-89ab-ae3d-ed9c-2d58b132efdb" testName="BU-SUB-01 each plan starts pending without altering dates or owner(plan: Premium)" computerName="DESKTOP-EDKSURA" duration="00:00:00.0188675" startTime="2026-11-29T21:57:52.2321849-05:00" endTime="2026-11-29T21:57:52.2367285-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cbff8b66-2ff8-4624-901d-e18ed2716d03" />
+    <UnitTestResult executionId="99afc164-b95b-4e78-b76d-820c8462f585" testId="a2645e1e-2a5a-1484-10be-a4efd9695ffe" testName="BU-DEV-03 door changes preserve the last reading" computerName="DESKTOP-EDKSURA" duration="00:00:00.0003921" startTime="2026-11-29T21:57:52.2621953-05:00" endTime="2026-11-29T21:57:52.2622663-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="99afc164-b95b-4e78-b76d-820c8462f585" />
+    <UnitTestResult executionId="233d9eb4-675b-4f2b-ad0d-47d147957aef" testId="b7127884-da32-f4fe-171f-c6b599fee935" testName="BU-DEV-02 updating seven readings does not change ownership" computerName="DESKTOP-EDKSURA" duration="00:00:00.0042114" startTime="2026-11-29T21:57:52.2615243-05:00" endTime="2026-11-29T21:57:52.2616039-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="233d9eb4-675b-4f2b-ad0d-47d147957aef" />
+    <UnitTestResult executionId="7c592b53-0ea4-4d53-93e3-b96f7cfda2c1" testId="0bd1a8f1-9c8e-50a0-1fa9-a2e8bcfb623f" testName="BU-EST-01 establishment preserves owner address and location together" computerName="DESKTOP-EDKSURA" duration="00:00:00.0010474" startTime="2026-11-29T21:57:52.2627744-05:00" endTime="2026-11-29T21:57:52.2628287-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7c592b53-0ea4-4d53-93e3-b96f7cfda2c1" />
+    <UnitTestResult executionId="71091438-7a6e-4628-8cc3-34a6195c2862" testId="f97c21fd-7cb8-e0e1-4d55-abbc1d6a316e" testName="BU-DEV-04 updates do not leak into another device" computerName="DESKTOP-EDKSURA" duration="00:00:00.0025464" startTime="2026-11-29T21:57:52.2927259-05:00" endTime="2026-11-29T21:57:52.2928249-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="71091438-7a6e-4628-8cc3-34a6195c2862" />
+    <UnitTestResult executionId="632ce66f-48a4-412c-abeb-6755b2d4e8a5" testId="a22714b3-4659-bd0d-b99c-b3a851a79d88" testName="BU-IAM-01 signup retains the supplied hash rather than raw password(role: Operator)" computerName="DESKTOP-EDKSURA" duration="00:00:00.0002238" startTime="2026-11-29T21:57:52.2944850-05:00" endTime="2026-11-29T21:57:52.2945718-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="632ce66f-48a4-412c-abeb-6755b2d4e8a5" />
+    <UnitTestResult executionId="8590fe87-6ead-4f5d-9b4f-9e1f2a4f5c50" testId="ae19aa1c-3779-cc88-e76f-a4f3222ea5fd" testName="BU-IAM-02 editing profile preserves identity role and hash" computerName="DESKTOP-EDKSURA" duration="00:00:00.0006905" startTime="2026-11-29T21:57:52.2969655-05:00" endTime="2026-11-29T21:57:52.2970486-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8590fe87-6ead-4f5d-9b4f-9e1f2a4f5c50" />
+    <UnitTestResult executionId="23ffeeb5-5bf6-497e-8df9-c2590a621369" testId="5811693d-0c4f-05a4-f186-ca9baeb3b56d" testName="BU-IAM-03 replacing password hash preserves the profile" computerName="DESKTOP-EDKSURA" duration="00:00:00.0059696" startTime="2026-11-29T21:57:52.2593661-05:00" endTime="2026-11-29T21:57:52.2594556-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="23ffeeb5-5bf6-497e-8df9-c2590a621369" />
+    <UnitTestResult executionId="b56cb7c7-a772-488f-a41f-e47561891155" testId="42d5601c-e915-3e8e-e8da-10991e051584" testName="BU-SUB-01 each plan starts pending without altering dates or owner(plan: Enterprise)" computerName="DESKTOP-EDKSURA" duration="00:00:00.0000224" startTime="2026-11-29T21:57:52.2575070-05:00" endTime="2026-11-29T21:57:52.2575654-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b56cb7c7-a772-488f-a41f-e47561891155" />
+    <UnitTestResult executionId="a3e037d4-c9cf-410a-862e-92730214b299" testId="08fe11d9-1372-aa1d-fb76-7f123acc6463" testName="BU-LOG-01 transport creation retains medication site and sensors" computerName="DESKTOP-EDKSURA" duration="00:00:00.0034125" startTime="2026-11-29T21:57:52.2953447-05:00" endTime="2026-11-29T21:57:52.2954283-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a3e037d4-c9cf-410a-862e-92730214b299" />
+    <UnitTestResult executionId="35f71ba1-b570-44ee-af8c-1e31908ad64e" testId="376e95ec-1177-d4d7-01e8-8fb30467cdeb" testName="BU-LOG-02 transport readings preserve door and establishment" computerName="DESKTOP-EDKSURA" duration="00:00:00.0003769" startTime="2026-11-29T21:57:52.2608598-05:00" endTime="2026-11-29T21:57:52.2609144-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="35f71ba1-b570-44ee-af8c-1e31908ad64e" />
+    <UnitTestResult executionId="13641ae1-8b1b-4144-9d3e-c31b09e61e19" testId="1148175d-c8c6-d5a3-c439-5eb5218767a7" testName="BU-IAM-01 signup retains the supplied hash rather than raw password(role: Admin)" computerName="DESKTOP-EDKSURA" duration="00:00:00.0019207" startTime="2026-11-29T21:57:52.2937093-05:00" endTime="2026-11-29T21:57:52.2937955-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="13641ae1-8b1b-4144-9d3e-c31b09e61e19" />
+    <UnitTestResult executionId="1205bb41-1a83-40fc-99de-6f6f961bb5f3" testId="7f7355de-ec79-b3f1-ddb8-2b850c6b4135" testName="BU-SUB-01 each plan starts pending without altering dates or owner(plan: Basic)" computerName="DESKTOP-EDKSURA" duration="00:00:00.0002954" startTime="2026-11-29T21:57:52.2561306-05:00" endTime="2026-11-29T21:57:52.2562338-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1205bb41-1a83-40fc-99de-6f6f961bb5f3" />
+    <UnitTestResult executionId="fd095af3-3d1e-4416-b80e-5eab1aeebcfc" testId="ac5385ae-00bf-a814-6bee-8c4e2767eaaa" testName="BU-LOG-03 transport door update keeps recorded measurements" computerName="DESKTOP-EDKSURA" duration="00:00:00.0071770" startTime="2026-11-29T21:57:52.2602373-05:00" endTime="2026-11-29T21:57:52.2602915-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd095af3-3d1e-4416-b80e-5eab1aeebcfc" />
+    <UnitTestResult executionId="dfaa5813-bc18-421f-9d3c-0aae55a4821c" testId="2d492e8e-cf76-1c68-2e39-cfae80a4fde4" testName="BU-DEV-01 creation retains site and sensor configuration" computerName="DESKTOP-EDKSURA" duration="00:00:00.0028741" startTime="2026-11-29T21:57:52.2961504-05:00" endTime="2026-11-29T21:57:52.2962303-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dfaa5813-bc18-421f-9d3c-0aae55a4821c" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="BU-SUB-01 each plan starts pending without altering dates or owner(plan: Enterprise)" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="42d5601c-e915-3e8e-e8da-10991e051584">
+      <Execution id="b56cb7c7-a772-488f-a41f-e47561891155" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="SubscriptionFromCommandIsPending" />
+    </UnitTest>
+    <UnitTest name="BU-IAM-03 replacing password hash preserves the profile" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="5811693d-0c4f-05a4-f186-ca9baeb3b56d">
+      <Execution id="23ffeeb5-5bf6-497e-8df9-c2590a621369" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="PasswordUpdateDoesNotChangeProfile" />
+    </UnitTest>
+    <UnitTest name="BU-LOG-03 transport door update keeps recorded measurements" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="ac5385ae-00bf-a814-6bee-8c4e2767eaaa">
+      <Execution id="fd095af3-3d1e-4416-b80e-5eab1aeebcfc" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="TransportDoorPreservesReading" />
+    </UnitTest>
+    <UnitTest name="BU-DEV-01 creation retains site and sensor configuration" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="2d492e8e-cf76-1c68-2e39-cfae80a4fde4">
+      <Execution id="dfaa5813-bc18-421f-9d3c-0aae55a4821c" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="DeviceCreationPreservesScope" />
+    </UnitTest>
+    <UnitTest name="BU-DEV-04 updates do not leak into another device" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="f97c21fd-7cb8-e0e1-4d55-abbc1d6a316e">
+      <Execution id="71091438-7a6e-4628-8cc3-34a6195c2862" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="DevicesKeepIndependentState" />
+    </UnitTest>
+    <UnitTest name="BU-DEV-02 updating seven readings does not change ownership" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="b7127884-da32-f4fe-171f-c6b599fee935">
+      <Execution id="233d9eb4-675b-4f2b-ad0d-47d147957aef" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="DeviceReadingPreservesMetadata" />
+    </UnitTest>
+    <UnitTest name="BU-LOG-01 transport creation retains medication site and sensors" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="08fe11d9-1372-aa1d-fb76-7f123acc6463">
+      <Execution id="a3e037d4-c9cf-410a-862e-92730214b299" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="TransportCreationPreservesScope" />
+    </UnitTest>
+    <UnitTest name="BU-DEV-03 door changes preserve the last reading" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="a2645e1e-2a5a-1484-10be-a4efd9695ffe">
+      <Execution id="99afc164-b95b-4e78-b76d-820c8462f585" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="DeviceDoorDoesNotOverwriteReading" />
+    </UnitTest>
+    <UnitTest name="BU-IAM-01 signup retains the supplied hash rather than raw password(role: Admin)" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="1148175d-c8c6-d5a3-c439-5eb5218767a7">
+      <Execution id="13641ae1-8b1b-4144-9d3e-c31b09e61e19" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="SignupDoesNotStoreCommandPassword" />
+    </UnitTest>
+    <UnitTest name="BU-IAM-01 signup retains the supplied hash rather than raw password(role: Operator)" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="a22714b3-4659-bd0d-b99c-b3a851a79d88">
+      <Execution id="632ce66f-48a4-412c-abeb-6755b2d4e8a5" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="SignupDoesNotStoreCommandPassword" />
+    </UnitTest>
+    <UnitTest name="BU-SUB-01 each plan starts pending without altering dates or owner(plan: Basic)" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="7f7355de-ec79-b3f1-ddb8-2b850c6b4135">
+      <Execution id="1205bb41-1a83-40fc-99de-6f6f961bb5f3" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="SubscriptionFromCommandIsPending" />
+    </UnitTest>
+    <UnitTest name="BU-EST-01 establishment preserves owner address and location together" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="0bd1a8f1-9c8e-50a0-1fa9-a2e8bcfb623f">
+      <Execution id="7c592b53-0ea4-4d53-93e3-b96f7cfda2c1" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="EstablishmentCreationKeepsItsContext" />
+    </UnitTest>
+    <UnitTest name="BU-IAM-02 editing profile preserves identity role and hash" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="ae19aa1c-3779-cc88-e76f-a4f3222ea5fd">
+      <Execution id="8590fe87-6ead-4f5d-9b4f-9e1f2a4f5c50" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="ProfileUpdateDoesNotChangeSecurityFields" />
+    </UnitTest>
+    <UnitTest name="BU-SUB-01 each plan starts pending without altering dates or owner(plan: Premium)" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="8dc36bd9-89ab-ae3d-ed9c-2d58b132efdb">
+      <Execution id="cbff8b66-2ff8-4624-901d-e18ed2716d03" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="SubscriptionFromCommandIsPending" />
+    </UnitTest>
+    <UnitTest name="BU-LOG-02 transport readings preserve door and establishment" storage="c:\users\usuario\documents\chatgpt\exp software\review\kv6-platform\tests\backend-unit\bin\debug\net10.0\kairolabs.domain.tests.dll" id="376e95ec-1177-d4d7-01e8-8fb30467cdeb">
+      <Execution id="35f71ba1-b570-44ee-af8c-1e31908ad64e" />
+      <TestMethod codeBase="C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="KairoLabs.Domain.Tests.CoreEntitiesTests" name="TransportReadingDoesNotChangeScope" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="8dc36bd9-89ab-ae3d-ed9c-2d58b132efdb" executionId="cbff8b66-2ff8-4624-901d-e18ed2716d03" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a2645e1e-2a5a-1484-10be-a4efd9695ffe" executionId="99afc164-b95b-4e78-b76d-820c8462f585" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b7127884-da32-f4fe-171f-c6b599fee935" executionId="233d9eb4-675b-4f2b-ad0d-47d147957aef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0bd1a8f1-9c8e-50a0-1fa9-a2e8bcfb623f" executionId="7c592b53-0ea4-4d53-93e3-b96f7cfda2c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f97c21fd-7cb8-e0e1-4d55-abbc1d6a316e" executionId="71091438-7a6e-4628-8cc3-34a6195c2862" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a22714b3-4659-bd0d-b99c-b3a851a79d88" executionId="632ce66f-48a4-412c-abeb-6755b2d4e8a5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ae19aa1c-3779-cc88-e76f-a4f3222ea5fd" executionId="8590fe87-6ead-4f5d-9b4f-9e1f2a4f5c50" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5811693d-0c4f-05a4-f186-ca9baeb3b56d" executionId="23ffeeb5-5bf6-497e-8df9-c2590a621369" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42d5601c-e915-3e8e-e8da-10991e051584" executionId="b56cb7c7-a772-488f-a41f-e47561891155" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="08fe11d9-1372-aa1d-fb76-7f123acc6463" executionId="a3e037d4-c9cf-410a-862e-92730214b299" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="376e95ec-1177-d4d7-01e8-8fb30467cdeb" executionId="35f71ba1-b570-44ee-af8c-1e31908ad64e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1148175d-c8c6-d5a3-c439-5eb5218767a7" executionId="13641ae1-8b1b-4144-9d3e-c31b09e61e19" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f7355de-ec79-b3f1-ddb8-2b850c6b4135" executionId="1205bb41-1a83-40fc-99de-6f6f961bb5f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ac5385ae-00bf-a814-6bee-8c4e2767eaaa" executionId="fd095af3-3d1e-4416-b80e-5eab1aeebcfc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2d492e8e-cf76-1c68-2e39-cfae80a4fde4" executionId="dfaa5813-bc18-421f-9d3c-0aae55a4821c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados sin formato de lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos los resultados cargados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="15" executed="15" passed="15" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.14)&#xD;
+[xUnit.net 00:00:00.10]   Discovering: KairoLabs.Domain.Tests&#xD;
+[xUnit.net 00:00:00.17]   Discovered:  KairoLabs.Domain.Tests&#xD;
+[xUnit.net 00:00:00.21]   Starting:    KairoLabs.Domain.Tests&#xD;
+[xUnit.net 00:00:00.33]   Finished:    KairoLabs.Domain.Tests&#xD;
+</StdOut>
+    </Output>
+    <CollectorDataEntries>
+      <Collector agentName="DESKTOP-EDKSURA" uri="datacollector://microsoft/CoverletCodeCoverage/1.0" collectorDisplayName="XPlat code coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="DESKTOP-EDKSURA\coverage.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>

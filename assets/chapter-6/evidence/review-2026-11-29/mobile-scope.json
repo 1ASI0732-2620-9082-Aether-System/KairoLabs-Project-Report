@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Mobile",
+  "revision": "3d2f2d920a3e9af2e1012c69c10125fb53ed2d5d",
+  "files": [
+    ".gitignore",
+    "README.md",
+    "app.js",
+    "index.html",
+    "init",
+    "package-lock.json",
+    "package.json",
+    "styles.css"
+  ],
+  "scope": "El árbol raíz revisado contiene HTML, JavaScript y CSS; no acredita un proyecto Android/iOS nativo. No se ejecutó como app nativa."
+}

@@ -6,15 +6,32 @@ Este capítulo presenta la estrategia de verificación y validación de **KairoL
 
 La verificación examina la corrección de las entidades, funciones y contratos técnicos; la validación contrasta el comportamiento del producto con las necesidades del personal operativo de almacenes y de los gestores farmacéuticos descritas en los capítulos II y III.
 
-Revalidación ampliada: 20/20 unitarias, 14/14 de integración y 4/4 escenarios BDD en cada viewport. Se publicaron runner BDD, ESLint y mediciones de calidad; permanecen 77 advertencias y vulnerabilidades de dependencias. [Versiones y resultados de la actualización](../assets/chapter-6/metadata/verification-2026-11-02.json).
+**Resultados históricos de la revalidación del 2 de noviembre de 2026:** 20/20 unitarias, 14/14 de integración y 4/4 escenarios BDD en cada viewport. Se publicaron runner BDD, ESLint y mediciones de calidad; permanecen 77 advertencias y vulnerabilidades de dependencias. [Versiones y resultados de la actualización](../assets/chapter-6/metadata/verification-2026-11-02.json).
 
 ---
+
+
+**Actualización documental — 29 de noviembre de 2026 (America/Lima).** Se conserva la evidencia histórica y se añaden los registros de comprobaciones locales efectivamente completadas. Esta actualización modifica únicamente el repositorio del informe: las correcciones y ampliaciones ensayadas en copias locales del frontend y backend **no se publicaron en los repositorios de producto**. Una prueba local aprobada no acredita que esos cambios estén integrados, desplegados o aprobados por otro integrante.
+
+| Comprobación | Resultado verificable | Alcance y estado |
+| :--- | :--- | :--- |
+| Unitarias frontend | 20 aprobadas, 0 fallidas. | Nueva ejecución local; TAP anexado. La suite histórica sigue publicada en el frontend. |
+| Unitarias backend | 15 aprobadas, 0 fallidas. | Suite xUnit local sobre entidades; TRX y fuente de las pruebas anexados al informe. Pendiente incorporarla a KairoLabs-Platform y a CI. |
+| Formato frontend | Verificación Prettier aprobada. | Configuración y aplicación local; no publicadas en el frontend. |
+| ESLint frontend | 0 errores y 77 advertencias. | Se mantienen observaciones de complejidad, comparaciones y claves dinámicas. |
+| Auditorías npm local completa y producción | 0 avisos, códigos de salida 0. | Después de actualizaciones compatibles locales; no se declaran remediadas las versiones remotas ni los registros históricos. |
+| Compilación frontend y backend | Frontend código 0; backend 0 errores y 0 advertencias en el registro de compilación anexado. | Copias locales; el ensayo unitario backend anterior todavía registraba avisos de Pkcs 9.0.0. |
+| Integración API/MySQL | Se conserva 14/14 de la ejecución histórica. | No hubo una nueva ejecución completa de los 14 casos en esta actualización. |
+| Ampliación BDD/sistema | Ejecución interrumpida con incidencias; sin aprobación nueva. | El log parcial no sustituye 4/4 y 22/22 históricos por viewport. |
+| Aplicación móvil nativa | Sin nueva evidencia ejecutada. | El árbol raíz revisado de KairoLabs-Mobile contiene HTML, JavaScript y CSS; no acredita un proyecto Android/iOS nativo. |
+
+El manifiesto identifica versiones base, alcance y hashes de los anexos: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/review-summary.json. Para reproducir los resultados históricos deben usarse los commits fijados en sus secciones; no se asume que la cabecera actual de una rama sea idéntica a esas versiones.
 
 ## 6.1. Testing Suites & Validation
 
 La estrategia de pruebas de KairoLabs prioriza las funcionalidades que sostienen el flujo operativo del producto: identificación del usuario, organización de establecimientos, asignación de operadores, consulta y actualización de variables ambientales, seguimiento de transportes y gestión de suscripciones. Se utilizan casos positivos, negativos y de frontera para detectar tanto errores de lógica como inconsistencias entre los componentes.
 
-La guía del proyecto solicita documentar la creación y ejecución de pruebas sobre entidades principales y comprobar la interacción entre módulos, frontend, backend y APIs. Por ello, la estrategia separa las pruebas unitarias, que trabajan en aislamiento, de las pruebas de integración, que requieren conexiones reales entre componentes. Posteriormente se incorporarán escenarios BDD y pruebas del sistema completo.
+La guía del proyecto solicita documentar la creación y ejecución de pruebas sobre entidades principales y comprobar la interacción entre módulos, frontend, backend y APIs. Por ello, la estrategia separa las pruebas unitarias, que trabajan en aislamiento, de las pruebas de integración, que requieren conexiones reales entre componentes. Las secciones 6.1.3 y 6.1.4 documentan los cuatro recorridos BDD/sistema históricos ya ejecutados y delimitan su alcance; no equivalen a cobertura de toda la aplicación.
 
 **Base técnica y alcance**
 
@@ -26,10 +43,10 @@ La rama `feature/chapter-5` aporta el contexto de implementación, incluido el u
 
 | Nivel | Objetivo | Componentes de KairoLabs | Estado de este aporte |
 | :--- | :--- | :--- | :--- |
-| Unitarias | Comprobar lógica de dominio sin HTTP ni base de datos. | `Device`, `Subscription`, `SignInCommand`; entidades del backend como alcance complementario. | Suite inicial del frontend ejecutada; backend pendiente. |
+| Unitarias | Comprobar lógica de dominio sin HTTP ni base de datos. | `Device`, `Subscription`, `SignInCommand`; entidades del backend como alcance complementario. | Frontend: 20 casos publicados y nueva ejecución local. Backend: 15 casos locales, pendientes de incorporación al repositorio del producto. |
 | Integración | Comprobar contratos y colaboración entre componentes reales. | Gateways Axios, API REST, servicios de aplicación, repositorios y MySQL. | Suite revalidada: 14 casos, 14 aprobados y 0 fallidos. |
-| BDD | Expresar el comportamiento esperado desde la perspectiva del usuario. | Acceso, asignación de operadores y atención de desviaciones. | Esqueleto en 6.1.3. |
-| Sistema | Validar recorridos completos y manejo de fallos. | Aplicación web y versión móvil que se entregue. | Esqueleto en 6.1.4. |
+| BDD | Expresar el comportamiento esperado desde la perspectiva del usuario. | Acceso válido/inválido y consulta de establecimientos y dispositivos. | Cuatro escenarios históricos con Cucumber/Playwright por viewport; ampliación local no aprobada. |
+| Sistema | Validar recorridos completos y manejo de fallos. | Aplicación web en escritorio y navegador móvil emulado. | Cuatro recorridos históricos; aplicación móvil nativa y cobertura integral pendientes. |
 
 **Priorización y trazabilidad**
 
@@ -46,7 +63,7 @@ La rama `feature/chapter-5` aporta el contexto de implementación, incluido el u
 
 Las pruebas unitarias iniciales se ejecutan con **Node.js 24.11.1**, `node:test` y `node:assert/strict`. Se importan directamente las clases de dominio del frontend, sin montar componentes Vue ni cargar servicios HTTP. El ejecutor de Node permite comprobar estas funciones sin introducir dependencias adicionales en el proyecto.
 
-Las pruebas de integración se ejecutan con **Node.js**, HTTP y Axios reales sobre **Kestrel + ASP.NET Core 10 + MySQL exclusivo de pruebas**. El orquestador crea una base nueva por ejecución, inicia los servicios y realiza la limpieza al finalizar. Se comprueba la persistencia mediante consultas SQL independientes; no se utiliza un proveedor en memoria. **xUnit** se mantiene como propuesta para ampliar las pruebas unitarias de entidades del backend, todavía pendientes. La implementación ejecutada de integración no utiliza `WebApplicationFactory`.
+Las pruebas de integración se ejecutan con **Node.js**, HTTP y Axios reales sobre **Kestrel + ASP.NET Core 10 + MySQL exclusivo de pruebas**. El orquestador crea una base nueva por ejecución, inicia los servicios y realiza la limpieza al finalizar. Se comprueba la persistencia mediante consultas SQL independientes; no se utiliza un proveedor en memoria. **xUnit** se utilizó en la ampliación local de 15 pruebas unitarias del backend descrita en 6.1.1; su incorporación al repositorio del producto sigue pendiente. La implementación ejecutada de integración no utiliza `WebApplicationFactory`.
 
 Los datos deben ser sintéticos y reproducibles: un administrador, un operador, dos establecimientos independientes, un dispositivo y un transporte por establecimiento, y una suscripción de prueba. Los valores ambientales se fijan explícitamente; la simulación aleatoria y sus temporizadores deben desactivarse durante las verificaciones de persistencia.
 
@@ -358,26 +375,41 @@ static toNum(v) {
 | :--- | :--- | :--- | :--- |
 | DEF-UNIT-01: conversión de valores ausentes a cero. | Una lectura inexistente podía mostrarse como alarma térmica y distorsionar la interpretación del monitoreo. Se relaciona con US53, US55 y US66. | Validar ausencia de dato antes de convertir y ampliar la regresión con blancos, `undefined` y ceros reales. | Publicado y revalidado el 31 de octubre de 2026. |
 
-El hallazgo confirma la utilidad de probar condiciones negativas y no únicamente valores dentro de rango. Los 20 casos aprobados acreditan las comprobaciones descritas; no representan cobertura total del código ni permiten afirmar que todo el monitoreo esté libre de defectos. La ampliación a otras métricas y las pruebas unitarias de las entidades del backend permanecen pendientes; los resultados de integración se documentan en 6.1.2.
+El hallazgo confirma la utilidad de probar condiciones negativas y no únicamente valores dentro de rango. Los 20 casos aprobados acreditan las comprobaciones descritas; no representan cobertura total del código ni permiten afirmar que todo el monitoreo esté libre de defectos. La ampliación a otras métricas sigue pendiente. Se ejecutaron además 15 casos unitarios locales del backend, descritos a continuación; su incorporación al repositorio de producto permanece pendiente. Los resultados históricos de integración se documentan en 6.1.2.
 
-**Ampliación prevista para entidades del backend**
+**Ampliación local para entidades del backend — 29 de noviembre de 2026**
 
-La guía incluye las entidades principales del sistema. Por ello, la suite del frontend debe complementarse con los siguientes casos sobre el backend reutilizado. Esta matriz es un diseño pendiente de implementación y ejecución.
+Se creó y ejecutó localmente un proyecto xUnit para .NET 10 que referencia las entidades del backend, sin iniciar Kestrel ni MySQL. Se aplicaron datos sintéticos y aserciones sobre preservación de estado y contexto. El resultado TRX registra **15 pruebas aprobadas y ninguna fallida**: cuatro sobre Device, tres sobre Transport, tres variantes de plan de Subscription, cuatro sobre User y una sobre Establishment. Las variantes de una teoría se cuentan como casos ejecutados, no como funcionalidades diferentes.
+
+Se verificaron la conservación de sede y configuración, la actualización de las siete lecturas y de la puerta, la independencia entre instancias, el estado inicial Pending de la suscripción y la preservación de identidad, rol y hash al editar el perfil. La comprobación de que User conserva el hash recibido no demuestra por sí sola la seguridad del servicio de hashing.
+
+**Anexos de la ejecución local:**
+
+- TRX: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/backend-unit.trx
+- Registro completo: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/backend-unit-run.txt
+- Fuente de las pruebas como anexo documental: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/backend-unit-source.cs.txt
+- Definición del proyecto local: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/backend-unit-project.csproj.txt
+
+El ensayo unitario se ejecutó antes de la actualización local de Pkcs y registró los avisos NU1902/NU1903 de 9.0.0. La compilación posterior con Pkcs 9.0.21 terminó sin advertencias, pero no se presenta como una nueva ejecución de esas 15 pruebas. No se integró ni publicó este proyecto de pruebas en KairoLabs-Platform, conforme al alcance exclusivamente documental de esta actualización.
+
+La matriz original queda reconciliada con ese resultado; los casos de Operator todavía no se ejecutaron:
 
 | ID propuesto | Entidad o función | Comprobación esperada | Estado |
 | :--- | :--- | :--- | :--- |
-| UT-BE-01 | `Device.UpdateSensorReading()` | Sustituir las siete variables ambientales conservando identidad y establecimiento. | No ejecutado. |
-| UT-BE-02 | `Device.UpdateDoorStatus()` | Actualizar la puerta sin alterar la lectura ni la sede. | No ejecutado. |
+| UT-BE-01 | `Device.UpdateSensorReading()` | Sustituir las siete variables ambientales conservando identidad y establecimiento. | Aprobado localmente: BU-DEV-02. Pendiente de integración en el repositorio del producto. |
+| UT-BE-02 | `Device.UpdateDoorStatus()` | Actualizar la puerta sin alterar la lectura ni la sede. | Aprobado localmente: BU-DEV-03. Pendiente de integración en el repositorio del producto. |
 | UT-BE-03 | `Operator.IncrementAlertsAnswered()` | Incrementar de 0 a 1 y de 1 a 2 sin modificar horario o asignación. | No ejecutado. |
 | UT-BE-04 | `Operator.UpdateSchedule()` y `UpdateEstablishment()` | Actualizar únicamente el atributo correspondiente. | No ejecutado. |
-| UT-BE-05 | `Subscription(CreateSubscriptionCommand)` | Conservar plan, fechas y administrador; iniciar en `Pending`, según el constructor actual. | No ejecutado. |
-| UT-BE-06 | Funciones equivalentes de `Transport` | Actualizar lecturas y estado de puerta preservando el vínculo con la sede. | No ejecutado. |
+| UT-BE-05 | `Subscription(CreateSubscriptionCommand)` | Conservar plan, fechas y administrador; iniciar en `Pending`, según el constructor actual. | Aprobado localmente: BU-SUB-01 (tres planes). Pendiente de integración en el repositorio del producto. |
+| UT-BE-06 | Funciones equivalentes de `Transport` | Actualizar lecturas y estado de puerta preservando el vínculo con la sede. | Aprobado localmente: BU-LOG-01 a BU-LOG-03. Pendiente de integración en el repositorio del producto. |
 
 No se atribuyen a `SensorReading` ni a `Email` validaciones que no están implementadas: en el código revisado son registros que almacenan valores. Las restricciones adicionales de formato, fechas o rangos deben vincularse con un requisito y con la capa que las aplique antes de declarar que están verificadas.
 
 ---
 
 ### 6.1.2. Core Integration Tests.
+
+**Vigencia del resultado:** los 14 casos aprobados que siguen corresponden a la versión y ejecución históricas identificadas en esta sección. El 29 de noviembre se preparó un entorno local API/MySQL para ampliar BDD, pero no se completó una nueva ejecución de esta suite de 14 casos. No se actualiza su fecha ni se traslada su aprobación a cambios no publicados.
 
 Las pruebas de integración de KairoLabs verifican que sus componentes colaboran correctamente mediante comunicaciones y persistencia reales. Se implementó una suite que inicia la API ASP.NET Core del proyecto original, utiliza una instancia MySQL aislada y comprueba el flujo entre controladores, servicios de aplicación, repositorios y base de datos. Además, se integran los gateways Axios y assemblers del frontend de KairoLabs con esa API.
 
@@ -643,6 +675,8 @@ Referencia técnica de la corrección: [configuración de JWT Bearer en ASP.NET 
 
 ### 6.1.3. Core Behavior-Driven Development (BDD)
 
+**Actualización de alcance:** los resultados aprobados que siguen son históricos. Se prepararon localmente escenarios adicionales de acceso anónimo, recarga, cierre de sesión y tratamiento de una etiqueta HTML como texto. La ejecución ampliada fue interrumpida con incidencias y no constituye una revalidación aprobada. Registro parcial: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/bdd-incomplete-run.txt. No se suman los escenarios propuestos al total aprobado ni se publicaron los cambios del runner o del frontend.
+
 Se implementó y publicó una suite Cucumber.js con escenarios Gherkin en español y pasos Playwright que operan sobre la interfaz Vue, la API ASP.NET Core y MySQL reales. La revalidación del **2 de noviembre de 2026 (America/Lima)** obtuvo **4 escenarios aprobados de 4 y 22 pasos aprobados de 22 en escritorio**, y los mismos resultados en móvil emulado. En conjunto son ocho ejecuciones de cuatro escenarios, no ocho funcionalidades diferentes.
 
 **Trazabilidad y reproducción**
@@ -713,6 +747,8 @@ Característica: Acceso y consulta de información operativa
 
 ### 6.1.4. Core System Tests
 
+**Cobertura real:** esta sección acredita cuatro recorridos concretos de la aplicación web. La vista móvil utiliza emulación de navegador; no acredita un dispositivo físico, una aplicación nativa ni todos los procesos del sistema. En la revisión del 29 de noviembre no se obtuvo nueva evidencia nativa. Árbol y revisión consultados: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/mobile-scope.json.
+
 Los mismos escenarios BDD ejercitan cuatro recorridos de sistema completos dentro de su alcance: formulario de acceso, respuesta API, sesión y panel; rechazo de credenciales; consulta de sedes; consulta de dispositivos. Se comprueban tanto respuestas HTTP como contenido visible. La navegación de consulta abre rutas reales del frontend después del login; no se afirma cobertura de todos los menús ni gestos táctiles.
 
 | ID | Recorrido y comprobación | Escritorio 1440 × 1000 | Pixel 7 emulado |
@@ -782,6 +818,11 @@ npm run quality
 
 #### 6.2.1.1. Coding standard & Code conventions.
 
+**Comprobación local de formato añadida el 29 de noviembre.** Se definieron y aplicaron en la copia de frontend espacios con indentación de dos, punto y coma, comillas simples y finales de línea LF mediante Prettier y EditorConfig. `npm run format:check` terminó aprobado. Esta configuración y sus cambios de formato **no se publicaron** en KairoLabs-Frontend; por tanto, no se atribuye su cumplimiento a la rama remota. El análisis de convenciones C# completo sigue pendiente; xUnit y una compilación correcta no sustituyen ese análisis.
+
+Registro de formato: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/frontend-format-check.txt. Registro ESLint local: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/frontend-lint.txt. El recuento volvió a ser 0 errores y 77 advertencias; no se eliminaron advertencias ni se desactivaron reglas para presentar una aprobación artificial.
+
+
 La configuración publicada combina las reglas recomendadas de JavaScript y las esenciales de Vue, más reglas explícitas para variables, comparaciones, complejidad y seguridad. Las convenciones observadas del proyecto incluyen `*.entity.js`, `*.assembler.js`, stores y componentes Vue separados por contexto. No se afirma cumplimiento integral de Airbnb, todas las prioridades de Vue, indentación o punto y coma: la configuración ejecutada no aplica esas guías completas.
 
 **Tabla 12**
@@ -801,6 +842,23 @@ La configuración publicada combina las reglas recomendadas de JavaScript y las 
 *Nota.* Elaboración propia a partir de [eslint.json](../assets/chapter-6/evidence/quality/eslint.json) y [salida de lint](../assets/chapter-6/evidence/quality/lint.txt). Leaflet se declara de solo lectura únicamente en la vista que lo carga por CDN; no se desactiva `no-undef` globalmente.
 
 #### 6.2.1.2. Code Quality & Code Security
+
+**Comparación local de calidad y dependencias — 29 de noviembre.** El análisis local registró 94 archivos, 773 funciones, complejidad media 2,68, máxima 25 y 11 funciones por encima de 15. La duplicación medida fue 5,62 %. El cambio de formato modifica la distribución y el recuento de líneas; no se interpreta la diferencia frente al 5,12 % histórico como una variación funcional demostrada de mantenibilidad.
+
+Tras actualizaciones npm compatibles y sin ejecutar scripts de instalación, las auditorías locales completa y de producción devolvieron cero avisos y código 0. La compilación frontend terminó con código 0. Este resultado describe el lockfile local ensayado; **no cierra los avisos de los commits históricos ni acredita que la rama remota haya sido actualizada**.
+
+En el backend se ensayó localmente Pkcs 9.0.21 y se obtuvo una compilación sin errores ni advertencias. No se ejecutó una auditoría NuGet integral ni una nueva ejecución xUnit posterior a ese cambio; no se afirma ausencia global de vulnerabilidades del backend.
+
+- Resumen local de métricas: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/frontend-quality-summary.json
+- Auditoría npm completa: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/frontend-npm-audit.json
+- Auditoría npm de producción: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/frontend-npm-audit-production.json
+- Compilación frontend: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/frontend-build.txt
+- Compilación backend posterior al cambio local: https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/backend-build.txt
+
+**Revisión de entradas ejecutables:** en la versión base del frontend se detectaron `node init` y un cargador ofuscado en `vite.config.js`. Se retiraron únicamente en la copia local antes de ejecutar las comprobaciones. Los hashes del material revisado se conservan en https://github.com/1ASI0732-2620-9082-Aether-System/KairoLabs-Project-Report/blob/main/assets/chapter-6/evidence/review-2026-11-29/entrypoint-review.json. Como no se publicaron esos cambios, queda pendiente revisar y corregir los entry points de la rama del producto antes de usarla como base de una nueva verificación. Esta revisión de patrones no equivale a un análisis completo de malware.
+
+**Resultados históricos conservados a continuación.** Las métricas, los 21 paquetes con avisos y las capturas de noviembre 2 pertenecen a aquella ejecución y no se sustituyen por resultados de otra versión local.
+
 
 **Calidad y mantenibilidad**
 
@@ -932,6 +990,21 @@ Un problema se considera resuelto cuando la corrección está identificada y hay
 **Relación con la responsabilidad ética y profesional**
 
 Esta revisión se relaciona con el **ABET Student Outcome 4** porque ayuda a tomar decisiones responsables y a explicar con claridad qué funciona y qué falta comprobar. En KairoLabs, una lectura ausente presentada como crítica puede confundir al personal del almacén, mientras que un permiso mal configurado puede exponer información de los establecimientos. Revisar estos puntos y dejar evidencia de las correcciones permite evaluar sus posibles efectos sociales y económicos y decidir qué mejoras atender primero.
+
+
+**Estado documental al 29 de noviembre de 2026**
+
+| Pendiente revisado | Corrección documental / evidencia | Estado del producto |
+| :--- | :--- | :--- |
+| BDD/sistema figuraban como esqueleto en la matriz inicial. | Se corrigió la matriz para describir los cuatro recorridos históricos. | Alcance histórico conservado; nueva ampliación no aprobada. |
+| Ausencia de evidencia unitaria backend. | Se anexaron fuente documental y TRX de 15 pruebas locales. | Pendiente integración en el repositorio del backend y en CI; Operator y otras entidades no cubiertas continúan pendientes. |
+| Convenciones de formato no verificadas. | Se anexa control Prettier local aprobado; ESLint conserva sus 77 advertencias. | Configuración y formato no publicados en el frontend; revisión completa de C# pendiente. |
+| Vulnerabilidades de dependencias. | Se anexan auditorías npm locales con cero avisos y compilación .NET local sin advertencias después de actualizar Pkcs. | Actualizaciones no publicadas. No se declara remediación remota ni cierre del análisis de SQLi/XSS. |
+| Rutas protegidas, roles y pertenencia. | Se documenta el alcance probado y se conserva el intento BDD parcial. | Matriz de autorización completa y nuevas regresiones aprobadas pendientes. |
+| Migraciones y primer arranque. | El entorno local llegó a iniciar API/MySQL, sin completar la revalidación ampliada. | No se declara corregida la incidencia histórica ni el comportamiento de reinicios. |
+| Cobertura móvil. | Se diferencia web emulada de implementación nativa y se anexa el árbol del repositorio móvil consultado. | No existe nueva evidencia de pruebas nativas en esta revisión. |
+
+Los cambios en este informe no constituyen aprobación por pares, despliegue ni corrección de las aplicaciones. La evidencia histórica mantiene su versión y fecha; los anexos nuevos identifican los ensayos locales y sus límites. No se añadieron aprobaciones, participantes, pruebas de penetración ni métricas no medidas.
 
 ## 6.3. Validation Interviews
 

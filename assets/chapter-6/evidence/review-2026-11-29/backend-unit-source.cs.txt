@@ -1,0 +1,156 @@
+using Device = TechnoByteLambders.MediTrackSensor.Platform.Monitoring.Domain.Model.Aggregates.Device;
+using DC = TechnoByteLambders.MediTrackSensor.Platform.Monitoring.Domain.Model.Commands;
+using DV = TechnoByteLambders.MediTrackSensor.Platform.Monitoring.Domain.Model.ValueObjects;
+using Transport = TechnoByteLambders.MediTrackSensor.Platform.Logistics.Domain.Model.Aggregates.Transport;
+using TC = TechnoByteLambders.MediTrackSensor.Platform.Logistics.Domain.Model.Commands;
+using TV = TechnoByteLambders.MediTrackSensor.Platform.Logistics.Domain.Model.ValueObjects;
+using User = TechnoByteLambders.MediTrackSensor.Platform.Iam.Domain.Model.Aggregates.User;
+using UC = TechnoByteLambders.MediTrackSensor.Platform.Iam.Domain.Model.Commands;
+using UV = TechnoByteLambders.MediTrackSensor.Platform.Iam.Domain.Model.ValueObjects;
+using Subscription = TechnoByteLambders.MediTrackSensor.Platform.Subscriptions.Domain.Model.Aggregates.Subscription;
+using SC = TechnoByteLambders.MediTrackSensor.Platform.Subscriptions.Domain.Model.Commands;
+using SV = TechnoByteLambders.MediTrackSensor.Platform.Subscriptions.Domain.Model.ValueObjects;
+using Establishment = TechnoByteLambders.MediTrackSensor.Platform.Establishments.Domain.Model.Aggregates.Establishment;
+using EV = TechnoByteLambders.MediTrackSensor.Platform.Establishments.Domain.Model.ValueObjects;
+
+namespace KairoLabs.Domain.Tests;
+
+public class CoreEntitiesTests
+{
+    private static Device DeviceFor(int site = 7) => new(new DC.CreateDeviceCommand("Cold room", DV.TypeOfMedication.Refrigerated, site, "{\"temperature\":true}"));
+    private static Transport TransportFor() => new(new TC.CreateTransportCommand("Van", TV.TypeOfMedication.Refrigerated, 9, "{\"temperature\":true}"));
+    private static User UserFor(UV.UserRole role = UV.UserRole.Operator) => new(new UC.SignUpCommand("Synthetic user", "00000000", "user@example.invalid", "900000000", "Operator", new DateOnly(2026, 1, 1), role, "raw-not-for-storage", ""), "stored-hash");
+
+    [Fact(DisplayName = "BU-DEV-01 creation retains site and sensor configuration")]
+    public void DeviceCreationPreservesScope()
+    {
+        var d = DeviceFor();
+        Assert.Equal(7, d.EstablishmentId.Value);
+        Assert.Equal("Cold room", d.ExactLocation);
+        Assert.Equal(DV.TypeOfMedication.Refrigerated, d.TypeOfMedication);
+        Assert.Equal("{\"temperature\":true}", d.EnabledSensors);
+        Assert.Equal(0m, d.SensorReading.Temperature);
+        Assert.Equal(DV.DoorStatus.Closed, d.DoorStatus);
+    }
+
+    [Fact(DisplayName = "BU-DEV-02 updating seven readings does not change ownership")]
+    public void DeviceReadingPreservesMetadata()
+    {
+        var d = DeviceFor();
+        var reading = new DV.SensorReading(0m, 50m, 120m, 420m, .03m, 1013m, 12m);
+        Assert.Same(d, d.UpdateSensorReading(reading));
+        Assert.Equal(reading, d.SensorReading);
+        Assert.Equal(7, d.EstablishmentId.Value);
+        Assert.Equal("Cold room", d.ExactLocation);
+        Assert.Equal(DV.DoorStatus.Closed, d.DoorStatus);
+    }
+
+    [Fact(DisplayName = "BU-DEV-03 door changes preserve the last reading")]
+    public void DeviceDoorDoesNotOverwriteReading()
+    {
+        var d = DeviceFor();
+        var reading = new DV.SensorReading(-1.5m, 50, 120, 420, .03m, 1013, 12);
+        d.UpdateSensorReading(reading);
+        Assert.Same(d, d.UpdateDoorStatus(DV.DoorStatus.Open));
+        Assert.Equal(DV.DoorStatus.Open, d.DoorStatus);
+        Assert.Equal(reading, d.SensorReading);
+    }
+
+    [Fact(DisplayName = "BU-DEV-04 updates do not leak into another device")]
+    public void DevicesKeepIndependentState()
+    {
+        var first = DeviceFor(7); var second = DeviceFor(8);
+        first.UpdateSensorReading(new DV.SensorReading(6, 40, 80, 300, 0, 1000, 1));
+        first.UpdateDoorStatus(DV.DoorStatus.Open);
+        Assert.Equal(0m, second.SensorReading.Temperature);
+        Assert.Equal(DV.DoorStatus.Closed, second.DoorStatus);
+        Assert.Equal(8, second.EstablishmentId.Value);
+    }
+
+    [Fact(DisplayName = "BU-LOG-01 transport creation retains medication site and sensors")]
+    public void TransportCreationPreservesScope()
+    {
+        var t = TransportFor();
+        Assert.Equal("Van", t.TypeOfTransport);
+        Assert.Equal(9, t.EstablishmentId.Value);
+        Assert.Equal(TV.TypeOfMedication.Refrigerated, t.TypeOfMedication);
+        Assert.Equal("{\"temperature\":true}", t.EnabledSensors);
+        Assert.Equal(0m, t.SensorReading.Temperature);
+    }
+
+    [Fact(DisplayName = "BU-LOG-02 transport readings preserve door and establishment")]
+    public void TransportReadingDoesNotChangeScope()
+    {
+        var t = TransportFor();
+        var reading = new TV.SensorReading(0, 60, 150, 400, .05m, 1013, 10);
+        Assert.Same(t, t.UpdateSensorReading(reading));
+        Assert.Equal(reading, t.SensorReading);
+        Assert.Equal(9, t.EstablishmentId.Value);
+        Assert.Equal(TV.DoorStatus.Closed, t.DoorStatus);
+    }
+
+    [Fact(DisplayName = "BU-LOG-03 transport door update keeps recorded measurements")]
+    public void TransportDoorPreservesReading()
+    {
+        var t = TransportFor();
+        var reading = new TV.SensorReading(5, 60, 150, 400, .05m, 1013, 10);
+        t.UpdateSensorReading(reading);
+        Assert.Same(t, t.UpdateDoorStatus(TV.DoorStatus.Open));
+        Assert.Equal(reading, t.SensorReading);
+        Assert.Equal(TV.DoorStatus.Open, t.DoorStatus);
+    }
+
+    [Theory(DisplayName = "BU-SUB-01 each plan starts pending without altering dates or owner")]
+    [InlineData(SV.SubscriptionPlan.Basic)]
+    [InlineData(SV.SubscriptionPlan.Premium)]
+    [InlineData(SV.SubscriptionPlan.Enterprise)]
+    public void SubscriptionFromCommandIsPending(SV.SubscriptionPlan plan)
+    {
+        var start = new DateOnly(2026, 11, 29); var end = start.AddMonths(1);
+        var s = new Subscription(new SC.CreateSubscriptionCommand(plan, start, end, 12));
+        Assert.Equal(plan, s.Plan); Assert.Equal(start, s.StartDate); Assert.Equal(end, s.EndDate);
+        Assert.Equal(SV.SubscriptionStatus.Pending, s.Status); Assert.Equal(12, s.AdminId.Value);
+    }
+
+    [Theory(DisplayName = "BU-IAM-01 signup retains the supplied hash rather than raw password")]
+    [InlineData(UV.UserRole.Admin)]
+    [InlineData(UV.UserRole.Operator)]
+    public void SignupDoesNotStoreCommandPassword(UV.UserRole role)
+    {
+        var u = UserFor(role);
+        Assert.Equal("stored-hash", u.PasswordHash);
+        Assert.NotEqual("raw-not-for-storage", u.PasswordHash);
+        Assert.Equal(role, u.Role); Assert.Equal("user@example.invalid", u.Email.Value);
+        Assert.Equal("00000000", u.Dni.Value);
+    }
+
+    [Fact(DisplayName = "BU-IAM-02 editing profile preserves identity role and hash")]
+    public void ProfileUpdateDoesNotChangeSecurityFields()
+    {
+        var u = UserFor();
+        Assert.Same(u, u.UpdateProfile("Updated", "911111111", "Supervisor", "photo.png"));
+        Assert.Equal("Updated", u.Name); Assert.Equal("911111111", u.Phone);
+        Assert.Equal("Supervisor", u.JobTitle); Assert.Equal("photo.png", u.Photo);
+        Assert.Equal(UV.UserRole.Operator, u.Role); Assert.Equal("stored-hash", u.PasswordHash);
+        Assert.Equal("user@example.invalid", u.Email.Value); Assert.Equal("00000000", u.Dni.Value);
+    }
+
+    [Fact(DisplayName = "BU-IAM-03 replacing password hash preserves the profile")]
+    public void PasswordUpdateDoesNotChangeProfile()
+    {
+        var u = UserFor();
+        Assert.Same(u, u.UpdatePasswordHash("new-hash"));
+        Assert.Equal("new-hash", u.PasswordHash); Assert.Equal("Synthetic user", u.Name);
+        Assert.Equal(UV.UserRole.Operator, u.Role); Assert.Equal("user@example.invalid", u.Email.Value);
+    }
+
+    [Fact(DisplayName = "BU-EST-01 establishment preserves owner address and location together")]
+    public void EstablishmentCreationKeepsItsContext()
+    {
+        var address = new EV.Address("Synthetic street", "Test district", "Lima", "Peru");
+        var location = new EV.Location(-12.04m, -77.03m);
+        var e = new Establishment("Synthetic warehouse", EV.EstablishmentType.Warehouse, address, location, "900000000", "site@example.invalid", "https://example.invalid", new EV.AdminId(12));
+        Assert.Equal(12, e.AdminId.Value); Assert.Equal(address, e.Address); Assert.Equal(location, e.Location);
+        Assert.Equal("Synthetic warehouse", e.EstablishmentName); Assert.Equal("site@example.invalid", e.Email);
+    }
+}

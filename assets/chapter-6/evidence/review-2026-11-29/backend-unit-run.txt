@@ -1,0 +1,17 @@
+  Determinando los proyectos que se van a restaurar...
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\backend\TechnoByteLambders.MediTrackSensor.Platform\TechnoByteLambders.MediTrackSensor.Platform.csproj : warning NU1902: El paquete "System.Security.Cryptography.Pkcs" 9.0.0 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-2fmv-rv2c-59x7 [C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\KairoLabs.Domain.Tests.csproj]
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\backend\TechnoByteLambders.MediTrackSensor.Platform\TechnoByteLambders.MediTrackSensor.Platform.csproj : warning NU1903: El paquete "System.Security.Cryptography.Pkcs" 9.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-846f-f764-76mx [C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\KairoLabs.Domain.Tests.csproj]
+  Se ha restaurado C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\backend\TechnoByteLambders.MediTrackSensor.Platform\TechnoByteLambders.MediTrackSensor.Platform.csproj (en 1.4 s).
+  Se ha restaurado C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\KairoLabs.Domain.Tests.csproj (en 9.37 s).
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\backend\TechnoByteLambders.MediTrackSensor.Platform\TechnoByteLambders.MediTrackSensor.Platform.csproj : warning NU1902: El paquete "System.Security.Cryptography.Pkcs" 9.0.0 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-2fmv-rv2c-59x7
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\backend\TechnoByteLambders.MediTrackSensor.Platform\TechnoByteLambders.MediTrackSensor.Platform.csproj : warning NU1903: El paquete "System.Security.Cryptography.Pkcs" 9.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-846f-f764-76mx
+  TechnoByteLambders.MediTrackSensor.Platform -> C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\backend\TechnoByteLambders.MediTrackSensor.Platform\bin\Debug\net10.0\TechnoByteLambders.MediTrackSensor.Platform.dll
+  KairoLabs.Domain.Tests -> C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll
+Serie de pruebas para C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\tests\backend-unit\bin\Debug\net10.0\KairoLabs.Domain.Tests.dll (.NETCoreApp,Version=v10.0)
+1 archivos de prueba en total coincidieron con el patrón especificado.
+Archivo de resultados: C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\evidence\backend-unit\backend-unit.trx
+
+Correctas! - Con error:     0, Superado:    15, Omitido:     0, Total:    15, Duración: 79 ms - KairoLabs.Domain.Tests.dll (net10.0)
+
+Datos adjuntos:
+  C:\Users\Usuario\Documents\ChatGPT\Exp Software\review\kv6-platform\evidence\backend-unit\c8521a7a-01ee-4af8-a61c-c274411410d6\coverage.cobertura.xml

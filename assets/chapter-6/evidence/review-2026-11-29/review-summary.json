@@ -1,0 +1,62 @@
+{
+  "review_date": "2026-11-29",
+  "timezone": "America/Lima",
+  "scope": "Actualización del informe. Las modificaciones de las copias de aplicación NO se publicaron en los repositorios de producto.",
+  "sources": {
+    "KairoLabs-Frontend": {
+      "branch": "master",
+      "sha": "16c2e56faf9694ce14259eee447e12c7f8bbb962"
+    },
+    "KairoLabs-Platform": {
+      "branch": "main",
+      "sha": "f34b02fbe18fcf5bd197e3c0101b1ed60bdb1610"
+    },
+    "KairoLabs-Project-Report": {
+      "branch": "main",
+      "sha": "f452c2067de11a8bb646e5bc8636402deeac7b49"
+    }
+  },
+  "frontend_unit": {
+    "passed": 20,
+    "failed": 0,
+    "scope": "copia local con cambios no publicados"
+  },
+  "backend_unit": {
+    "passed": 15,
+    "failed": 0,
+    "scope": "suite local experimental anexada; no incorporada al repositorio de aplicación",
+    "package_at_unit_run": "System.Security.Cryptography.Pkcs 9.0.0 (avisos registrados en backend-unit-run.txt)"
+  },
+  "bdd": {
+    "status": "interrumpida con incidencias; no es una revalidación aprobada",
+    "historical_results_preserved": true
+  },
+  "integration": {
+    "new_complete_run": false,
+    "historical_cases": 14
+  },
+  "changes_not_published": [
+    "retiro local de init y cargador ofuscado en vite.config.js",
+    "formato Prettier de src y corrección local de protección de rutas",
+    "actualizaciones compatibles npm con auditoría local sin avisos",
+    "actualización local de Pkcs a 9.0.21 y compilación sin avisos",
+    "ampliación local de escenarios BDD no validada completamente"
+  ],
+  "artifacts": {
+    "frontend-unit.tap": "955b96aab0e8ede9cdf9fa9935062ba06c45a055cf783b07b46fca965edb5127",
+    "frontend-lint.txt": "61628078db08757ce93d4bbe6947150f53cd5543670e33a12043729fbdf1d49b",
+    "frontend-format-check.txt": "3a0444820265fa781ea6d280ac0b5f4ecc4c0caa072f5ab12b6b4a1c74fba46e",
+    "frontend-quality-summary.json": "76bd237b024b29e36a3c2e989abdec4df82e89b1d04eb6a2a380a95d92404598",
+    "frontend-npm-audit.json": "a540174876420f3ffa8fe5490f8970a349e87d2550644d07d9a859c78eff0df7",
+    "frontend-npm-audit-production.json": "a540174876420f3ffa8fe5490f8970a349e87d2550644d07d9a859c78eff0df7",
+    "frontend-build.txt": "1f1175a8adb1d9dd19500f7f84d511e5919c7f7a4ed0e20140ec921cece755ae",
+    "backend-unit.trx": "7602429d08a6dc77111a03dc8d4f6439aee0bc225f44ed6e36943460f6258b2c",
+    "backend-unit-run.txt": "01066cc55954b44dfdeac7d9fa6f4edc0e577f8dea2c275676c7f092a51264ae",
+    "backend-unit-source.cs.txt": "86833077d539d3a2b0294812a43b9ef6ce23c7316845889ead1772e918ee1bc5",
+    "backend-unit-project.csproj.txt": "ce3a023563d3cb53c240d032c1e6ab2e1e1ac1a8640e87ee5d5d2471b4b0f526",
+    "backend-build.txt": "d5647cbf8ea7b9938a2343c5702e9a43d3db73227ac1b44423bd14002dc53ac8",
+    "bdd-incomplete-run.txt": "c0e58fd66d788868919a006be32564d01e3f6a13d0af2a3ddd5f199554b32851",
+    "mobile-scope.json": "ad54d930c80dc23e52a8db9fc9ed212573ed1ca7da566a5a875f571657d16ed0",
+    "entrypoint-review.json": "617307d527e6369f60a064f4b203d3dc175a11dec168b3b49ee612c09108fcc7"
+  }
+}

@@ -1,0 +1,141 @@
+
+> meditrack-sensor-frontend@0.0.0 lint
+> eslint src
+
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\application\establishment.store.js
+  84:23  warning  Generic Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\domain\model\establishment.entity.js
+  10:3  warning  Constructor has a complexity of 16. Maximum allowed is 15  complexity
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\domain\model\operator.entity.js
+  23:12  warning  Expected '===' and instead saw '=='                                           eqeqeq
+  36:90  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  55:17  warning  Expected '===' and instead saw '=='                                           eqeqeq
+  68:3   warning  Static method 'formatSchedule' has a complexity of 22. Maximum allowed is 15  complexity
+  69:18  warning  Expected '===' and instead saw '=='                                           eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\presentation\components\establishment-inspect-flow.vue
+   77:12  warning  Expected '!==' and instead saw '!='         eqeqeq
+   86:34  warning  Expected '===' and instead saw '=='         eqeqeq
+   91:43  warning  Expected '===' and instead saw '=='         eqeqeq
+   98:43  warning  Expected '===' and instead saw '=='         eqeqeq
+  104:43  warning  Expected '===' and instead saw '=='         eqeqeq
+  111:43  warning  Expected '===' and instead saw '=='         eqeqeq
+  143:48  warning  Expected '===' and instead saw '=='         eqeqeq
+  157:46  warning  Expected '===' and instead saw '=='         eqeqeq
+  220:15  warning  Variable Assigned to Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\presentation\views\assign-operator.vue
+   43:15  warning  Expected '===' and instead saw '=='  eqeqeq
+  103:73  warning  Expected '!==' and instead saw '!='  eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\presentation\views\map-of-establishments.vue
+  37:29  warning  'index' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+  40:11  warning  Expected '!==' and instead saw '!='                                      eqeqeq
+  40:26  warning  Expected '!==' and instead saw '!='                                      eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\presentation\views\view-establishment-device-detail.vue
+  60:15  warning  Variable Assigned to Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\presentation\views\view-operator-detail.vue
+  32:42  warning  Expected '!==' and instead saw '!='  eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\establishment\presentation\views\view-operators.vue
+  85:23  warning  Expected '===' and instead saw '=='  eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\iam\application\iam.store.js
+  130:3  warning  Async function 'loadProfileFromSession' has a complexity of 21. Maximum allowed is 15            complexity
+  284:3  warning  Async function 'completeHealthEntityRegistration' has a complexity of 25. Maximum allowed is 15  complexity
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\iam\infrastructure\authentication.guard.js
+  11:41  warning  'from' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\iam\presentation\views\billing-checkout.vue
+  115:9   warning  Generic Object Injection Sink  security/detect-object-injection
+  115:51  warning  Generic Object Injection Sink  security/detect-object-injection
+  119:36  warning  Generic Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\iam\presentation\views\profile.vue
+  37:21  warning  Generic Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\iam\presentation\views\register.vue
+  35:1  warning  Async function 'onSubmit' has a complexity of 16. Maximum allowed is 15  complexity
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\logistics\application\logistics.store.js
+  114:27  warning  Generic Object Injection Sink  security/detect-object-injection
+  114:56  warning  Generic Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\logistics\domain\model\transport.entity.js
+  10:3  warning  Constructor has a complexity of 22. Maximum allowed is 15  complexity
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\logistics\presentation\views\view-transport-detail.vue
+  48:15  warning  Variable Assigned to Object Injection Sink  security/detect-object-injection
+  60:15  warning  Variable Assigned to Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\logistics\presentation\views\view-transports.vue
+  96:7   warning  Generic Object Injection Sink  security/detect-object-injection
+  96:39  warning  Generic Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\monitoring\application\monitoring.store.js
+  116:27  warning  Generic Object Injection Sink  security/detect-object-injection
+  116:53  warning  Generic Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\monitoring\domain\model\device.entity.js
+    7:3   warning  Constructor has a complexity of 22. Maximum allowed is 15                     complexity
+  118:11  warning  Expected '===' and instead saw '=='                                           eqeqeq
+  130:17  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  132:17  warning  Variable Assigned to Object Injection Sink                                    security/detect-object-injection
+  133:13  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  140:3   warning  Static method 'evaluateMetric' has a complexity of 16. Maximum allowed is 15  complexity
+  147:15  warning  Expected '===' and instead saw '=='                                           eqeqeq
+  148:15  warning  Variable Assigned to Object Injection Sink                                    security/detect-object-injection
+  150:15  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  151:15  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  152:21  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  153:21  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  164:12  warning  Generic Object Injection Sink                                                 security/detect-object-injection
+  168:15  warning  Variable Assigned to Object Injection Sink                                    security/detect-object-injection
+  172:15  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  173:15  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  183:15  warning  Expected '===' and instead saw '=='                                           eqeqeq
+  208:27  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+  222:30  warning  Expected '!==' and instead saw '!='                                           eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\monitoring\presentation\components\control-center-panel.vue
+   64:38  warning  Function Call Object Injection Sink  security/detect-object-injection
+   80:13  warning  Expected '===' and instead saw '=='  eqeqeq
+  128:22  warning  Expected '!==' and instead saw '!='  eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\monitoring\presentation\components\sensor-readings-grid.vue
+  45:17  warning  Variable Assigned to Object Injection Sink                     security/detect-object-injection
+  46:16  warning  Expected '!==' and instead saw '!='                            eqeqeq
+  49:1   warning  Function 'tick' has a complexity of 19. Maximum allowed is 15  complexity
+  86:12  warning  Expected '===' and instead saw '=='                            eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\monitoring\presentation\views\view-device-detail.vue
+  70:15  warning  Variable Assigned to Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\monitoring\presentation\views\view-devices.vue
+   90:15  warning  Variable Assigned to Object Injection Sink  security/detect-object-injection
+  107:15  warning  Variable Assigned to Object Injection Sink  security/detect-object-injection
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\router.js
+  91:7  warning  'baseTitle' is never reassigned. Use 'const' instead  prefer-const
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\shared\infrastructure\mocks\mock-database.js
+  535:8  warning  Function 'addMockUser' has a complexity of 17. Maximum allowed is 15  complexity
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\shared\infrastructure\profile-demo.facade.js
+  26:8   warning  Async function 'fetchProfileDemoFromApis' has a complexity of 16. Maximum allowed is 15  complexity
+  49:43  warning  Expected '!==' and instead saw '!='                                                      eqeqeq
+  53:46  warning  Expected '!==' and instead saw '!='                                                      eqeqeq
+
+C:\Users\Usuario\Documents\ChatGPT\Exp Software\output\chapter-6-remediation\KairoLabs-Frontend\src\subscriptions\domain\model\subscription.entity.js
+  55:12  warning  Generic Object Injection Sink  security/detect-object-injection
+  61:15  warning  Generic Object Injection Sink  security/detect-object-injection
+
+✖ 77 problems (0 errors, 77 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+

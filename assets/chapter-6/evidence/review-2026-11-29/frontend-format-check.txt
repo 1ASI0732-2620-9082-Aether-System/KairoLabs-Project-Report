@@ -1,0 +1,6 @@
+
+> meditrack-sensor-frontend@0.0.0 format:check
+> prettier --check src eslint.config.js vite.config.js
+
+Checking formatting...
+All matched files use Prettier code style!
