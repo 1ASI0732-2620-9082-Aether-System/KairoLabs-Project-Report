@@ -4,13 +4,13 @@
 
 ### 1.1.1. Descripción de la Startup
 
-Aether System nace como una propuesta tecnológica enfocada en mejorar la conservación de medicamentos y otros productos termosensibles dentro de organizaciones del sector salud. Su objetivo principal es brindar a clínicas, farmacias, hospitales y operadores logísticos una herramienta digital que les permita anticiparse a desviaciones en las condiciones de almacenamiento y transporte, antes de que estas comprometan la calidad e inocuidad del producto.
+Aether System es la propuesta de startup del equipo, orientada a apoyar la conservación de medicamentos y otros productos termosensibles en organizaciones del sector salud. Su producto, KairoLabs, busca facilitar que el personal operativo y los gestores consulten condiciones ambientales, identifiquen desviaciones y organicen información de establecimientos, dispositivos y transportes.
 
-La solución, denominada KairoLabs, consiste en una plataforma compuesta por una aplicación web responsive y una aplicación móvil nativa que integran diversas funcionalidades orientadas a la trazabilidad sanitaria, tales como el monitoreo continuo de variables ambientales críticas (temperatura, humedad y exposición a la luz), la generación de alertas automáticas ante desviaciones respecto a los rangos permitidos y un histórico auditable de las condiciones de conservación por lote.
+La propuesta contempla monitoreo de temperatura, humedad y exposición a la luz, alertas, consulta histórica y supervisión multisede. Su alcance documentado incluye una aplicación web responsive y una API; la experiencia web en navegador móvil se distingue de cualquier incremento móvil nativo, cuya implementación debe acreditarse con sus propias evidencias. Estas capacidades y sus extensiones se detallan en los capítulos de diseño e implementación.
 
-El valor diferencial de la propuesta radica en centralizar, dentro de una sola plataforma, tanto mecanismos de supervisión preventiva como de reacción ante incidentes de conservación. Esto es especialmente relevante en un contexto regulatorio donde el almacenamiento de productos termolábiles debe mantenerse dentro de rangos estrictos —usualmente entre 2 °C y 8 °C para cadena de frío— conforme a la normativa nacional de Buenas Prácticas de Almacenamiento (DIGEMID, 2015). Al automatizar este control, KairoLabs reduce la dependencia de registros manuales de temperatura, uno de los puntos críticos identificados en los procesos de fiscalización sanitaria.
+El modelo de negocio propuesto es una suscripción para las organizaciones usuarias, con alcance y soporte por definir según sus necesidades de sedes y dispositivos. La disposición a pagar, la adopción y la viabilidad del soporte constituyen supuestos que deben contrastarse; no se presentan como ventas ni contratos obtenidos.
 
-Asimismo, la plataforma busca fortalecer la coordinación entre los distintos actores de la cadena de suministro farmacéutica, almacenes, transportistas y puntos de dispensación, promoviendo una gestión logística más trazable, oportuna y alineada con los estándares sanitarios vigentes en el país.
+El valor esperado consiste en reunir información para apoyar la supervisión y la trazabilidad. La plataforma no reemplaza las condiciones físicas de conservación, los procedimientos del establecimiento ni la responsabilidad profesional de sus usuarios. La reducción de pérdidas y la mejora de la respuesta son hipótesis del proyecto, no resultados acreditados por describir o implementar la solución.
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
@@ -30,35 +30,35 @@ Asimismo, la plataforma busca fortalecer la coordinación entre los distintos ac
 <td align="center"><img src="../assets/chapter-1/team/dhilsen-mallqui.jpeg" alt="Fotografía de Dhilsen Armil Mallqui Vilca" width="140"></td>
 <td>Mallqui Vilca, Dhilsen Armil</td>
 <td>Ingeniería de Software</td>
-<td>Código: U202319440. Estudiante de Ingeniería de Software con énfasis en el desarrollo de soluciones escalables, la aplicación de buenas prácticas de ingeniería y la configuración de entornos de despliegue continuo. Aporte al equipo: Orienta su aporte al cumplimiento de hitos técnicos del equipo, a la documentación rigurosa del proceso experimental y a la integración entre evidencia de campo, diseño de producto y pipelines de verificación.</td>
+<td>Código: U202319440. Estudiante de Ingeniería de Software con interés en soluciones escalables, buenas prácticas de ingeniería y configuración de entornos de despliegue continuo. Puedo aportar a la integración técnica, la documentación del proceso experimental y la organización de los pipelines de verificación.</td>
 </tr>
 
 <tr>
 <td align="center"><img src="../assets/chapter-1/team/sebastian-diaz.jpeg" alt="Fotografía de Sebastián Víctor André Díaz Mendoza" width="140"></td>
 <td>Diaz Mendoza, Sebastian Victor Andre</td>
 <td>Ingeniería de Software</td>
-<td>Código: U202415638. Soy Sebastian Diaz, actualmente estudio la carrera de Ingeniería de Software y para el presente proyecto me he enfocado en diseño de experiencia de usuario (UX/UI), además soy responsable de la interacción y usabilidad. Cuento con dominio en estructura de datos, algoritmos y base de datos. Con una capacidad de razonamiento lógico y ordenado, con conocimiento en paradigmas como la programación orientada a objetos y técnicas de aplicación en la complejidad algorítmica.</td>
+<td>Código: U202415638. Soy estudiante de Ingeniería de Software y me interesa el diseño de experiencia de usuario y de interfaces (UX/UI). Cuento con conocimientos de estructuras de datos, algoritmos, bases de datos y programación orientada a objetos. Puedo aportar al diseño de interacciones, la revisión de usabilidad y la resolución ordenada de problemas mediante razonamiento lógico.</td>
 </tr>
 
 <tr>
 <td align="center"><img src="../assets/chapter-1/team/carlo-ramirez.jpeg" alt="Fotografía de Carlo Patricio Ramirez Escalante" width="140"></td>
 <td>Ramirez Escalante, Carlo Patricio</td>
 <td>Ingeniería de Software</td>
-<td>Código: U202210787. Soy estudiante de Ingeniería de Software. Me interesa el desarrollo de soluciones tecnológicas que puedan resolver problemas reales y mejorar procesos mediante el uso de la tecnología. A lo largo de mi formación he adquirido conocimientos en programación, desarrollo web, bases de datos y herramientas de trabajo colaborativo. He tenido la oportunidad de participar en proyectos donde he aplicado tecnologías como Java, Python, JavaScript, TypeScript, HTML, CSS y Flutter, fortaleciendo tanto mis habilidades técnicas como mi capacidad para trabajar en equipo.. Aporte al equipo:Me considero una persona responsable, adaptable y con muchas ganas de seguir aprendiendo, asumir nuevos retos y aportar en proyectos relacionados con la tecnología y el desarrollo de software. .</td>
+<td>Código: U202210787. Soy estudiante de Ingeniería de Software con conocimientos de programación, desarrollo web, bases de datos y herramientas de colaboración. He aplicado Java, Python, JavaScript, TypeScript, HTML, CSS y Flutter en proyectos de mi formación. Puedo aportar al desarrollo e integración de funcionalidades, al trabajo colaborativo y a la revisión de soluciones técnicas; me caracterizan la responsabilidad y la adaptabilidad.</td>
 </tr>
 
 <tr>
 <td><img src="../assets/OblitasRodrigo.png" alt="Foto"></td>
-<td>[Oblitas Alcalde, Rodrigo]</td>
-<td>[Ingenieria de Software]</td>
-<td>Código: U20221G185. Soy Estudiante de Ingenieria de Software, estoy interesado en el desarrollo de software y soluciones que aporten al mundo real, me apasiona el deporte, me gusta mucho ir al gimnasio, al box y sobre todo programar, tengo habilidades en diferentes legnguajes de programacion, tengo experiencia con bases de datos, maquinas virtuales, linux y docker, soy una persona que trabaj bien en equipo y me gusta escuchar a los demas.</td>
+<td>Oblitas Alcalde, Rodrigo</td>
+<td>Ingeniería de Software</td>
+<td>Código: U20221G185. Soy estudiante de Ingeniería de Software, interesado en desarrollar soluciones para problemas reales. Cuento con experiencia en bases de datos, máquinas virtuales, Linux y Docker, además de conocimientos de programación. Puedo aportar a la configuración de entornos, el trabajo con datos y la colaboración técnica, manteniendo disposición para escuchar y coordinar con el equipo.</td>
 </tr>
 
 <tr>
 <td align="center"><img src="../assets/chapter-1/team/sandro-dinklange.jpeg" alt="Fotografía de Sandro Dinklange Arevalo" width="140"></td>
-<td>Dinklange Arevalo, Sandro </td>
+<td>Dinklange Arevalo, Sandro</td>
 <td>Ingeniería de Software</td>
-<td>Código: U202313419. Soy un estudiante de Ingeniería de Software en la UPC especializado en desarrollo Full-Stack. Domino lenguajes como C++, C# y Python, y me destaco por mi proactividad y facilidad para trabajar en entornos colaborativos.. Aporte al equipo:.</td>
+<td>Código: U202313419. Soy estudiante de Ingeniería de Software en la UPC, con interés en el desarrollo Full-Stack y conocimientos de C++, C# y Python. Puedo aportar al desarrollo de funcionalidades y a la resolución de problemas de programación, así como a la colaboración entre componentes de la solución. Me caracterizan la proactividad y la disposición para trabajar en equipo.</td>
 </tr>
 
 </tbody>
@@ -70,124 +70,93 @@ Asimismo, la plataforma busca fortalecer la coordinación entre los distintos ac
 
 ### 1.2.1. Antecedentes y problemática
 
-Para analizar el problema de forma estructurada, se aplica la metodología 5W2H, la cual permite identificar los aspectos clave del problema:
+Se aplica la técnica **5W2H** antes de formular el enunciado, los objetivos y el alcance. Se distinguen los antecedentes documentales de las premisas de investigación del equipo; un caso de fiscalización no representa a todos los establecimientos del país.
 
 **What (¿Qué está ocurriendo?)**
-En establecimientos de salud del Perú persisten fallas recurrentes en el almacenamiento de medicamentos y productos termosensibles, incluyendo ambientes de cadena de frío sin condiciones restringidas ni adecuadas para su conservación (Contraloría General de la República, 2026a).
 
-**Why (¿Por qué ocurre?)**
-Las principales causas identificadas incluyen:
-- Dependencia de registros manuales de temperatura, verificados solo al inicio y al final de la jornada, sin monitoreo continuo (DIGEMID, 2015).
-- Ausencia de áreas de cadena de frío exclusivas y de acceso restringido en establecimientos de menor complejidad (Contraloría General de la República, 2026b).
-- Escasa automatización de alertas ante desviaciones ambientales, lo que retrasa la detección de incidencias.
+Existen antecedentes de almacenamiento inadecuado de medicamentos en establecimientos de salud. La Contraloría documentó medicamentos próximos al piso y paredes y deficiencias de protección frente a la exposición solar en el Hospital I de Tingo María (Contraloría General de la República, 2025). Este caso sustenta la relevancia del problema, sin demostrar por sí solo la frecuencia nacional de desviaciones ambientales.
+
+**Why (¿Por qué requiere atención?)**
+
+El proyecto investiga si la dispersión de información, los registros manuales y la detección tardía dificultan la supervisión. Son premisas que deben examinarse mediante entrevistas y medición. La Resolución Ministerial N.° 132-2015/MINSA aprobó un manual de Buenas Prácticas de Almacenamiento para los establecimientos incluidos en su ámbito (Ministerio de Salud, 2015); la aplicación no sustituye ese marco ni acredita su cumplimiento.
 
 **Who (¿A quién afecta?)**
-- Hospitales, clínicas, farmacias, almacenes especializados y distribuidores farmacéuticos, sujetos a la supervisión de la Dirección General de Medicamentos, Insumos y Drogas (DIGEMID, 2015).
-- Pacientes, como stakeholders indirectos, en tanto dependen de que los medicamentos conserven su efectividad terapéutica hasta el punto de dispensación.
 
-**Where (¿Dónde ocurre?)**
+Los usuarios directos propuestos son el personal operativo de almacenes farmacéuticos y los gestores de entidades de salud responsables de supervisar sedes. Las organizaciones serían las posibles contratantes. Los pacientes son beneficiarios indirectos; las autoridades sanitarias son partes interesadas externas, sin asumir que comprarán o utilizarán el producto.
 
-El problema se manifiesta en establecimientos de salud públicos de distintas regiones del país. Informes de control recientes documentan medicamentos almacenados en contacto directo con el piso y áreas de cadena de frío sin condiciones adecuadas en Arequipa y Huánuco (Contraloría General de la República, 2026b; 2026c), así como fármacos vencidos por fallas de almacenamiento en Piura (Contraloría General de la República, 2026d).
+**Where (¿Dónde se delimita el problema?)**
 
-**When (¿Cuándo ocurre?)**
+El dominio es el almacenamiento y transporte farmacéutico en el Perú. El alcance inicial se centra en establecimientos y operaciones vinculadas a organizaciones participantes, por confirmar. Tingo María es un antecedente documentado, no una sede donde el equipo declare haber desplegado KairoLabs.
 
-La necesidad de control es permanente a lo largo de todo el ciclo logístico —recepción, almacenamiento, distribución y dispensación—, tal como lo exige el Manual de Buenas Prácticas de Almacenamiento (DIGEMID, 2015), siendo la etapa de transporte la de mayor criticidad por su menor trazabilidad.
+**When (¿Cuándo debe observarse?)**
 
-**How (¿Cómo ocurre?)**
+Se consideran las tareas de registro, consulta y atención de desviaciones durante almacenamiento y transporte. La frecuencia de control y los rangos aplicables deben definirse según el producto y el procedimiento autorizado del establecimiento; no se supone una frecuencia universal a partir de la propuesta de software.
 
-Se han reportado casos de productos sin tarjetas de control visibles, lotes apilados sin parihuelas de soporte y almacenes sin señalización de umbrales de temperatura, lo que dificulta identificar oportunamente una desviación ambiental (Contraloría General de la República, 2026a).
+**How (¿Cómo se plantea la brecha?)**
 
-**How Much (¿Cuánto impacto tiene?)**
+Se investiga cómo se registran las lecturas, quién las revisa, cómo se comunica una desviación y cómo se reúne el historial. La brecha propuesta es la dificultad de consultar y relacionar esa información en las tareas de los segmentos objetivo. No se afirma que no existan soluciones competidoras ni que todas las organizaciones carezcan de automatización.
 
-Según estimaciones difundidas a partir de datos de la Organización Mundial de la Salud, hasta el 25 % de las vacunas y el 20 % de los medicamentos termosensibles a nivel mundial pueden deteriorarse por desviaciones de temperatura durante su logística (Transporte.mx, 2025), lo que representa pérdidas económicas significativas y, sobre todo, un riesgo directo para la efectividad terapéutica y la seguridad del paciente.
+**How Much (¿Cuánto impacto se conoce?)**
 
-**Conclusión del análisis 5W2H:**
-
-Del análisis realizado se concluye que el problema no es únicamente administrativo, sino la ausencia de visibilidad en tiempo real sobre las condiciones ambientales críticas a lo largo de la cadena de conservación de medicamentos. Esta carencia incrementa el riesgo de pérdida de efectividad terapéutica, genera merma económica y expone a los establecimientos de salud a observaciones regulatorias. En este contexto, se identifica la oportunidad de desarrollar una plataforma tecnológica que centralice el monitoreo, la alerta temprana y la trazabilidad de las condiciones de conservación.
+No se dispone en este capítulo de una medición propia de deterioro, pérdidas económicas o tiempos basales de los establecimientos participantes. El diagnóstico del MINSA publicado en 2024 registra 97,13 % de capacidad instalada inadecuada en establecimientos del primer nivel al cierre de diciembre de 2023 (Ministerio de Salud, 2024, sección 9.1.1). Es un indicador de contexto de infraestructura, no una tasa de deterioro ni una estimación del ahorro que producirá KairoLabs. El impacto específico debe medirse con la línea base y los experimentos del capítulo VIII.
 
 **Enunciado del problema**
 
-Actualmente, los establecimientos de salud, farmacias y operadores logísticos del sector farmacéutico no cuentan con una herramienta tecnológica integrada que les permita monitorear en tiempo real las condiciones ambientales críticas durante el almacenamiento y transporte de medicamentos, generar alertas automáticas ante desviaciones y mantener evidencia histórica auditable, lo que incrementa el riesgo de deterioro no detectado y compromete la calidad e inocuidad del producto.
+El proyecto aborda la dificultad que puede enfrentar el personal operativo y gestor para consultar oportunamente condiciones ambientales, identificar desviaciones y reunir registros de conservación cuando la información se encuentra dispersa o depende de procedimientos manuales. Se busca determinar en qué contextos una plataforma integrada puede apoyar estas tareas, sin generalizar la brecha a todo el sector ni atribuirle resultados todavía no medidos.
+
+**Objetivo general**
+
+Desarrollar y evaluar KairoLabs como una solución de apoyo al monitoreo y la trazabilidad de condiciones ambientales en operaciones farmacéuticas, vinculando las funcionalidades con las necesidades de sus usuarios y con evidencia técnica y experimental.
+
+**Objetivos específicos**
+
+1. Caracterizar las tareas y dificultades del personal operativo y de los gestores mediante las actividades de investigación del proyecto.
+2. Integrar la consulta de establecimientos, dispositivos, transportes y lecturas en los recorridos documentados de la plataforma.
+3. Facilitar la interpretación de estados ambientales y la consulta del historial, delimitando las capacidades implementadas y las propuestas.
+4. Verificar el comportamiento de los componentes y su integración mediante las suites del capítulo VI.
+5. Planificar y evaluar las hipótesis de monitoreo, respuesta, auditoría, concordancia de lecturas y supervisión multisede con las métricas y condiciones del capítulo VIII.
+
+**Alcance inicial y límites**
+
+El proyecto académico abarca la experiencia web, los servicios de API y las funcionalidades de gestión y monitoreo descritas y evidenciadas en los capítulos IV a VI. Las funciones To-Be y la instrumentación experimental del capítulo VIII mantienen su propio estado de implementación y verificación. La consulta desde un navegador móvil no se presenta como prueba de una aplicación nativa.
+
+La integración física de sensores, su calibración, la interoperabilidad con inventarios externos y el seguimiento longitudinal requieren recursos, acceso y validaciones específicos. No se incluyen como resultados garantizados una certificación sanitaria, una garantía de conservación de todos los productos, un despliegue nacional ni una reducción demostrada de incidentes o pérdidas. Los periodos de tres y seis meses de las hipótesis corresponden a pilotos propuestos; no implican que estos se hayan ejecutado durante el ciclo académico.
 
 **Restricciones del proyecto**
 
-- El sistema depende de la disponibilidad y correcta calibración de los sensores IoT instalados.
-- Limitaciones en la cobertura de conectividad en zonas de menor infraestructura tecnológica.
-- Acceso restringido a datos oficiales de fiscalización sanitaria en tiempo real.
-- Tiempo de desarrollo acotado al ciclo académico.
-- Recursos técnicos y humanos limitados al equipo del curso.
+- Disponibilidad, conectividad, instalación y calibración de sensores e instrumentos de referencia para las pruebas que los requieran.
+- Acceso autorizado a establecimientos, participantes y registros operativos; protección de la información utilizada.
+- Variabilidad de las condiciones de almacenamiento, los productos y los procedimientos de cada organización.
+- Tiempo académico y recursos técnicos y humanos del equipo.
+- Necesidad de una línea base y una escala de observación suficiente antes de atribuir beneficios de negocio al producto.
 
-## 1.2.2. Lean UX Process
+### 1.2.2. Lean UX Process
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-En esta sección se analiza el problema desde el enfoque Lean UX, identificando por cada segmento clave el dominio, los puntos de dolor y la oportunidad de solución, con el objetivo de definir una propuesta de valor clara para el desarrollo del producto (Gothelf, 2013). Se plantean dos Problem Statements, correspondientes a los dos segmentos con mayor relación directa con el problema identificado.
+Los Problem Statements organizan dominio, segmentos, puntos de dolor, brecha, visión y segmento inicial conforme al enfoque Lean UX (Gothelf, 2013). Los dos segmentos coinciden con los descritos en 1.3. Las necesidades son puntos de partida para investigar; no constituyen conclusiones universales sobre todos los establecimientos.
 
----
+##### Problem Statement 1 — Personal operativo de almacenes farmacéuticos
 
-##### Problem Statement 1 — Personal encargado de almacenes farmacéuticos
+- **Domain:** consulta y registro de condiciones ambientales durante almacenamiento y transporte farmacéutico.
+- **Customer Segments:** personal operativo que registra lecturas, consulta dispositivos o participa en la atención de desviaciones.
+- **Pain Points:** posible dispersión de lecturas, dificultad para reconocer datos antiguos y demoras en comunicar o registrar una acción.
+- **Gap:** necesidad de relacionar lectura, vigencia, dispositivo y acción en el contexto de las tareas investigadas, sin asumir inexistencia de herramientas en el mercado.
+- **Vision / Strategy:** reunir información ambiental y estados comprensibles para apoyar una respuesta documentada.
+- **Initial Segment:** personal operativo de almacenes de organizaciones que acepten participar en la investigación, con acceso y tareas por confirmar.
+- **Problem Statement:** ¿cómo podemos ayudar al personal operativo a interpretar el estado y la vigencia de las lecturas y registrar una respuesta ante desviaciones de conservación?
 
-**Domain (Dominio del problema)**
+##### Problem Statement 2 — Entidades de salud y gestores farmacéuticos
 
-Conservación de medicamentos y productos termosensibles en almacenes farmacéuticos de hospitales, clínicas y centros de distribución del sector salud en el Perú.
+- **Domain:** supervisión de establecimientos y recuperación de información de conservación para revisión interna y auditoría.
+- **Customer Segments:** gestores farmacéuticos, administradores y responsables de almacenes de las organizaciones usuarias. Las autoridades regulatorias se consideran partes interesadas externas.
+- **Pain Points:** consolidación de información de varias sedes, selección de historiales pertinentes y dificultad para conservar el contexto de una consulta o reporte.
+- **Gap:** necesidad de consultar información relacionada por sede, dispositivo y periodo y distinguir registros completos, ausentes o antiguos.
+- **Vision / Strategy:** facilitar supervisión centralizada y recuperación trazable de registros como apoyo a decisiones profesionales, sin prometer cumplimiento normativo automático.
+- **Initial Segment:** gestores de organizaciones participantes con una o varias sedes y responsabilidades de supervisión por confirmar.
+- **Problem Statement:** ¿cómo podemos facilitar a los gestores la revisión de sus sedes y la recuperación de evidencia de conservación completa y contextualizada?
 
-**Customer Segments (Segmentos de clientes)**
-
-Personal operativo responsable del almacenamiento y manipulación de medicamentos en almacenes farmacéuticos.
-
-**Pain Points (Puntos de dolor)**
-- Ausencia de un sistema de monitoreo en tiempo real para condiciones críticas como temperatura, humedad y luz.
-- Dependencia de registros manuales, poco frecuentes y propensos a error.
-- Detección tardía de desviaciones ambientales, lo que aumenta el riesgo de deterioro de los medicamentos.
-
-**Gap (Brecha identificada)**
-
-No existe una herramienta automatizada que permita al personal de almacenes monitorear en tiempo real las condiciones críticas de almacenamiento, lo que genera vulnerabilidades en el proceso y compromete la efectividad de los medicamentos.
-
-**Vision / Strategy (Visión del producto)**
-
-KairoLabs busca dotar al personal de almacenes de un sistema de monitoreo continuo, basado en sensores IoT, que centralice la visualización de condiciones ambientales y emita alertas automáticas ante desviaciones.
-
-**Initial Segment (Segmento inicial)**
-
-Personal operativo de almacenes farmacéuticos de hospitales y clínicas, por ser los usuarios con interacción directa y frecuente sobre el control de las condiciones de conservación.
-
-**Problem Statement (Pregunta de diseño)**
-
-¿Cómo podemos proporcionar a los encargados de almacenes una solución que permita monitorear las condiciones de almacenamiento de los medicamentos en tiempo real, reducir las incidencias operativas no detectadas y mejorar la trazabilidad de los productos en un 30 % durante los primeros 6 meses?
-
----
-
-##### Problem Statement 2 — Personal de salud y entidades regulatorias
-
-**Domain (Dominio del problema)**
-
-Cumplimiento normativo de las condiciones de conservación de medicamentos, en el marco de la vigilancia sanitaria ejercida por entidades reguladoras del sector salud en el Perú.
-
-**Customer Segments (Segmentos de clientes)**
-
-Personal de salud responsable del cumplimiento normativo y entidades regulatorias vinculadas a la fiscalización de Buenas Prácticas de Almacenamiento.
-
-**Pain Points (Puntos de dolor)**
-- Carencia de un sistema automatizado que asegure y evidencie el cumplimiento de las normativas de conservación de medicamentos.
-- Dependencia de procesos manuales ineficaces para verificar el cumplimiento sanitario.
-- Dificultad para reconstruir evidencia histórica auditable ante fiscalizaciones.
-
-**Gap (Brecha identificada)**
-
-No existen herramientas automatizadas que permitan a las entidades de salud monitorear y garantizar, con evidencia auditable, el cumplimiento de las normativas de conservación de medicamentos, lo que pone en riesgo la calidad de los productos y la seguridad de los pacientes.
-
-**Vision / Strategy (Visión del producto)**
-
-KairoLabs busca ofrecer a las entidades de salud un registro histórico auditable y trazable de las condiciones de conservación, que facilite la verificación del cumplimiento normativo y la generación de reportes ante fiscalizaciones.
-
-**Initial Segment (Segmento inicial)**
-
-Personal de salud y responsables de cumplimiento normativo en hospitales y clínicas que forman parte del alcance inicial del producto.
-
-**Problem Statement (Pregunta de diseño)**
-
-¿Cómo podemos diseñar un sistema que permita a las entidades de salud cumplir con las normativas sanitarias de manera más eficiente, garantizando que el 100 % de los medicamentos se almacenen en condiciones adecuadas dentro de los primeros 12 meses de uso?
+Las preguntas de diseño no incorporan una promesa global de cumplimiento. Los resultados medibles y sus periodos se especifican como hipótesis en 1.2.2.3 y se operacionalizan en el capítulo VIII.
 
 #### 1.2.2.2. Lean UX Assumptions
 
@@ -198,19 +167,19 @@ A continuación, se presentan las principales suposiciones identificadas para el
 **1. Suposiciones sobre los usuarios**
 - El personal encargado de almacenes farmacéuticos (operarios, técnicos y responsables de control de medicamentos en hospitales y centros de distribución) constituye el usuario principal del producto.
 - Los usuarios utilizarán la plataforma durante toda la jornada operativa, tanto en dispositivos móviles como en computadoras, accediendo a un dashboard centralizado.
-- Los usuarios requieren una interfaz simple y clara, con codificación por colores (verde, amarillo, rojo), que no exija capacitación técnica extensa.
+- Los usuarios podrían beneficiarse de estados claros mediante texto y color, sin depender exclusivamente del color; la comprensión y la capacitación necesaria deben evaluarse.
 - Los usuarios valoran contar con alertas automáticas que les permitan responder rápidamente ante condiciones fuera de rango.
 
 **2. Suposiciones sobre el problema**
 - La falta de visibilidad en tiempo real sobre las condiciones de almacenamiento de medicamentos incrementa el riesgo de deterioro de los productos.
 - La detección tardía de anomalías ambientales impide una respuesta oportuna por parte del personal de almacenes.
 - La ausencia de alertas automáticas ante condiciones no ideales limita la capacidad de prevención de pérdidas económicas.
-- Las entidades de salud carecen de una solución automatizada que les permita cumplir de forma eficiente con las normativas sanitarias relacionadas con el almacenamiento de medicamentos.
+- Algunas organizaciones participantes podrían encontrar dificultades para reunir evidencia de conservación con sus herramientas actuales; su alcance debe contrastarse.
 
 **3. Suposiciones sobre la solución**
 - Un dashboard en tiempo real, alimentado por sensores IoT, permitirá al personal visualizar de forma inmediata el estado de conservación de los medicamentos.
 - Los sensores IoT podrán integrarse fácilmente a una plataforma centralizada, accesible desde cualquier dispositivo conectado, con datos históricos y en tiempo real.
-- La plataforma será compatible con los sistemas actuales de gestión de inventarios, permitiendo su integración sin interrumpir las operaciones diarias.
+- Una futura integración con inventarios podría aportar valor; la compatibilidad, el acceso y el esfuerzo técnico deben comprobarse antes de incluirla en el alcance implementado.
 - Los sensores IoT funcionarán de manera eficiente en condiciones ambientales extremas (temperaturas elevadas o alta humedad), comunes en algunos hospitales y almacenes.
 - La mayoría de los almacenes clave del sector salud cuentan con conexión a internet suficiente para sincronizar datos operativos en tiempo real.
 
@@ -223,198 +192,96 @@ A continuación, se presentan las principales suposiciones identificadas para el
 - El modelo de negocio se basará en un sistema de suscripción mensual escalable según la cantidad de almacenes y sensores IoT conectados, con soporte adicional para instalación y mantenimiento.
 - La adopción de la tecnología será rápida en el sector, debido a la creciente demanda de soluciones que mejoren la seguridad del paciente y el cumplimiento normativo.
 - Las entidades de salud están cada vez más dispuestas a invertir en tecnologías que optimicen costos y mejoren la eficiencia operativa a largo plazo.
-- La competencia en el mercado de monitoreo IoT para el sector farmacéutico aún se encuentra en etapas tempranas, lo que representa una oportunidad de posicionamiento como líderes en el nicho.
-- Entidades reguladoras como el MINSA promueven iniciativas digitales para la gestión de medicamentos, lo que facilita la adopción de soluciones tecnológicas como KairoLabs.
+- Se supone que existe una oportunidad de diferenciación en el contexto de los segmentos seleccionados; debe contrastarse con el análisis de competidores del capítulo II.
+- Se supone que el contexto de digitalización puede favorecer el interés por la propuesta; esto no acredita respaldo institucional, intención de compra ni adopción por una autoridad sanitaria.
 - La plataforma debe ser escalable para adaptarse al crecimiento de hospitales o redes de distribución, permitiendo agregar más sensores y almacenes sin dificultad.
 
-**Conclusión de las assumptions**
+**Estado de las assumptions**
 
 Estas suposiciones guían el desarrollo inicial de KairoLabs y permiten identificar los principales riesgos del proyecto, tanto a nivel de usuario, tecnología, mercado y modelo de negocio. No obstante, deberán ser validadas mediante entrevistas, prototipos y experimentación continua con los segmentos identificados, siguiendo los principios del enfoque Lean UX (Gothelf, 2013).
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-A continuación, se presentan las hipótesis del proyecto KairoLabs, formuladas bajo el enfoque Lean UX, con el objetivo de validar las decisiones de diseño mediante métricas medibles (Gothelf, 2013).
+Las hipótesis expresan creencias sobre cambios observables, no beneficios ya obtenidos (Gothelf, 2013). Para mantener trazabilidad con el capítulo VIII se conservan sus cinco temas, métricas y umbrales. Los porcentajes son metas propuestas del equipo; la comparación requiere línea base, condiciones equivalentes, tratamiento de datos faltantes y escala suficiente.
 
-**Hipótesis 1: Monitoreo en tiempo real y alertas para toma de decisiones**
+| Hipótesis | Creemos que / para / lograremos | Sabremos si la evidencia respalda la creencia cuando | Correspondencia experimental |
+| :--- | :--- | :--- | :--- |
+| 1. Monitoreo continuo | Creemos que consultar condiciones ambientales continuamente, para personal operativo y gestores, permitirá reconocer y atender desviaciones asociadas al deterioro. | La tasa de incidentes confirmados por lotes monitoreados disminuya al menos 30 % frente a una línea base comparable, durante tres meses de piloto. | Q-01, EXP-01 y MD-01. |
+| 2. Respuesta a alertas | Creemos que un aviso y un registro de atención trazables, para el personal operativo, permitirán responder antes a una desviación. | El tiempo mediano desde la primera lectura fuera de rango hasta la primera acción registrada disminuya al menos 25 % frente al proceso habitual durante tres meses. | Q-02, EXP-02 y MD-02. |
+| 3. Evidencia para auditoría | Creemos que consultar un historial contextualizado, para los responsables de supervisión, permitirá reunir registros pertinentes con menor esfuerzo. | El tiempo promedio para entregar solicitudes completas y equivalentes disminuya al menos 20 % frente a la búsqueda manual durante la observación de tres meses. | Q-03, EXP-03 y MD-03. |
+| 4. Concordancia de lecturas | Creemos que la captura automática, para los responsables del monitoreo, permitirá registrar lecturas más concordantes con un instrumento de referencia que el procedimiento manual. | La proporción de lecturas dentro de la tolerancia predefinida aumente al menos 25 % de forma relativa frente al registro manual en mediciones pareadas durante tres meses. | Q-04, EXP-04 y MD-04. |
+| 5. Supervisión multisede | Creemos que una vista centralizada, para los gestores, permitirá revisar sedes con mayor eficiencia y apoyar la prevención de pérdidas. | Se observe una reducción de al menos 30 % en el tiempo de revisión y de 20 % en la tasa de pérdidas documentadas, respecto de líneas base comparables, durante seis meses. Ambos resultados se evalúan por separado. | Q-05, EXP-05, MD-05 y MD-06. |
 
-Creemos que:
- Implementar una plataforma web con monitoreo en tiempo real de las condiciones de almacenamiento (temperatura, humedad y exposición a la luz) y alertas automáticas
-Para:
- El personal encargado de almacenes farmacéuticos en hospitales y centros de distribución
-Lograremos:
- Que el personal tome decisiones oportunas para evitar el deterioro de los productos farmacéuticos
-Sabremos que hemos tenido éxito cuando veamos:
-- Una mejora del 30 % en la reducción de incidentes relacionados con el deterioro de medicamentos durante los primeros 3 meses de uso de la plataforma.
-
-**Hipótesis 2: Alertas automáticas para reducción de riesgos**
-
-Creemos que:
- Generar alertas automáticas mediante sensores ante variaciones de temperatura, humedad o luz
-Para:
- Las entidades de salud responsables de la conservación de medicamentos
-Lograremos:
- Que tomen decisiones rápidas ante variaciones críticas en las condiciones de almacenamiento, reduciendo los riesgos asociados a un almacenamiento inadecuado
-Sabremos que hemos tenido éxito cuando veamos:
-- Una mejora del 25 % en la reducción de incidentes de deterioro de medicamentos durante los primeros 3 meses de uso del sistema de alertas.
-
-**Hipótesis 3: Datos históricos y reportes para trazabilidad**
-
-Creemos que:
- Habilitar la visualización de datos históricos y la generación de reportes automáticos sobre las condiciones de almacenamiento
-Para:
- Los usuarios responsables de la trazabilidad y el cumplimiento normativo
-Lograremos:
- Mejorar la trazabilidad y facilitar el cumplimiento de las normativas sanitarias de manera más eficiente
-Sabremos que hemos tenido éxito cuando veamos:
-- Una mejora del 20 % en la eficiencia de auditorías y cumplimiento normativo durante los primeros 3 meses de uso del sistema de reportes.
-
-**Hipótesis 4: Sensores IoT para reducir la dependencia manual**
-
-Creemos que:
- Integrar sensores IoT a la plataforma digital, con registro automático de las condiciones ambientales
-Para:
- El personal operativo de almacenes farmacéuticos
-Lograremos:
- Reducir la carga operativa y mejorar la precisión del monitoreo, disminuyendo la dependencia de procesos manuales y los errores humanos
-Sabremos que hemos tenido éxito cuando veamos:
-- Una mejora del 25 % en la precisión del monitoreo.
-- Una reducción del 30 % en los errores operativos durante los primeros 3 meses de uso del sistema.
-
-**Hipótesis 5: Plataforma centralizada multisede**
-
-Creemos que:
- Ofrecer una plataforma centralizada para la gestión de múltiples almacenes o sedes, con acceso a datos en tiempo real
-Para:
- Las entidades de salud con redes de distribución o múltiples establecimientos
-Lograremos:
- Optimizar la gestión de recursos, reducir pérdidas económicas y mejorar la eficiencia operativa
-Sabremos que hemos tenido éxito cuando veamos:
-- Una mejora del 30 % en la eficiencia operativa.
-- Una reducción del 20 % en pérdidas económicas durante los primeros 6 meses de uso del sistema centralizado.
+La referencia de 15 a 10 minutos del diseño experimental es una meta ilustrativa de respuesta, no una línea base medida. El objetivo relativo de 25 % de MD-04 debe revisarse antes de ejecutar si la precisión basal supera 80 %, porque exigiría superar 100 %. Estas restricciones se explican en las tarjetas del capítulo VIII. Los pilotos permanecen sujetos a acceso autorizado y factibilidad; ni una demostración funcional ni los recorridos simulados prueban estos beneficios.
 
 #### 1.2.2.4. Lean UX Canvas
 
-El Lean UX Canvas presentado a continuación sintetiza los principales elementos del modelo de negocio y la propuesta de valor de la solución KairoLabs. En este se integran el problema identificado, los resultados de negocio esperados, los segmentos de usuarios, los beneficios percibidos, las soluciones propuestas, las hipótesis formuladas y las prioridades de aprendizaje, permitiendo visualizar de manera estructurada la relación entre las necesidades del negocio, del usuario y las funcionalidades del producto. Este canvas sirve como base para la validación continua del proyecto mediante la experimentación y el enfoque iterativo propio de Lean UX.
+El Canvas sintetiza la visión de negocio, los usuarios, los resultados esperados y el siguiente aprendizaje. Sus beneficios y soluciones representan propuestas a contrastar, de acuerdo con el enfoque Lean UX (Gothelf, 2013).
 
 **1. Business Problem**
 
-La gestión del almacenamiento de medicamentos en el sistema de salud fue diseñada para conservar los productos farmacéuticos en condiciones seguras y garantizar su calidad durante el almacenamiento y transporte. Sin embargo, hemos observado que la falta de monitoreo en tiempo real y el uso de procesos manuales están afectando la eficacia de este sistema. Variables críticas como temperatura, humedad y exposición a la luz no están siendo controladas adecuadamente, lo que genera riesgos en la calidad de los medicamentos, tanto en los almacenes como durante su transporte.
-
-¿Cómo podríamos mejorar el sistema de gestión de almacenamiento de medicamentos para que las entidades de salud sean más exitosas, evidenciado por una reducción del 30 % en incidentes relacionados con el deterioro de los medicamentos, una mejora en la respuesta a desviaciones de condiciones ambientales y un aumento en el cumplimiento de las normativas de conservación?
+Las tareas de conservación pueden requerir relacionar lecturas, estados y acciones a partir de información dispersa o registros manuales. Se investiga en qué contextos esta situación dificulta al personal operativo interpretar desviaciones y a los gestores supervisar sedes y recuperar evidencia. La pregunta central es cómo apoyar esas tareas con información pertinente y trazable.
 
 **2. Business Outcomes**
 
-Nuestro producto fue diseñado para lograr la conservación y trazabilidad de los medicamentos en condiciones óptimas dentro de los almacenes farmacéuticos, mejorando la eficiencia operativa y asegurando el cumplimiento de las normativas sanitarias.
+Se adoptan las metas de las cinco hipótesis de 1.2.2.3: 30 % de reducción de incidentes, 25 % de reducción del tiempo mediano de respuesta, 20 % de reducción del tiempo de preparación de evidencia y 25 % de mejora relativa en concordancia de lecturas para pilotos de tres meses; para supervisión multisede, 30 % de reducción del tiempo y 20 % de reducción de la tasa de pérdidas durante seis meses.
 
-Hemos observado que el almacenamiento inadecuado y la falta de monitoreo en tiempo real están llevando a un aumento en las pérdidas económicas por medicamentos deteriorados, incumplimiento de las normativas de conservación y baja eficiencia en la gestión de los almacenes, lo que también afecta la trazabilidad y el control en múltiples sedes.
-
-¿Cómo podríamos mejorar el producto para que nuestros clientes sean más exitosos, según estos cambios medibles en su comportamiento?
-
-- Resultado de negocio 1: Reducir la pérdida de medicamentos por condiciones inadecuadas de almacenamiento en un 30 %.
-- Resultado de negocio 2: Mejorar la eficiencia en la gestión de almacenes farmacéuticos, alcanzando una reducción del 20 % en los tiempos de gestión operativa dentro de los primeros 6 meses.
-- Resultado de negocio 3: Disminuir el tiempo de respuesta ante incidencias relacionadas con condiciones ambientales de 15 a 10 minutos, mejorando la capacidad de reacción ante problemas críticos.
-- Resultado de negocio 4: Asegurar el cumplimiento del 100 % de las normativas sanitarias relacionadas con el almacenamiento de medicamentos dentro de los primeros 6 meses de uso.
-- Resultado de negocio 5: Optimizar la trazabilidad y control de los productos farmacéuticos en múltiples sedes, garantizando que el 80 % de los almacenes estén conectados y monitorizados en tiempo real.
+Como contexto de observación, el capítulo VIII propone MD-07 —cobertura de establecimientos— y MD-08 —controles conformes y trazables—. Sus metas de 80 % y 100 %, respectivamente, durante seis meses se limitan a los establecimientos y controles incluidos. MD-08 no representa el cumplimiento del 100 % de toda la normativa sanitaria ni garantiza que todos los medicamentos se conservarán correctamente. Todos estos valores son objetivos de planificación pendientes de medición.
 
 **3. Users**
 
-*Personal encargado de almacenes farmacéuticos*
-- ¿Quién compra el producto? Hospitales, clínicas y centros de distribución que necesitan optimizar el almacenamiento y monitoreo de medicamentos.
-- ¿Quién usa el producto? El personal operativo de los almacenes farmacéuticos: operarios, técnicos y encargados de la gestión de los productos.
-- ¿Quién configura el producto? Los administradores de las entidades de salud y el personal de soporte técnico en los almacenes.
-
-*Personal de salud (farmacéuticos, administradores hospitalarios)*
-- ¿Quién compra el producto? Hospitales, farmacias y clínicas que necesitan asegurar la conservación de medicamentos en condiciones óptimas.
-- ¿Quién usa el producto? Farmacéuticos y administradores hospitalarios que supervisan la distribución de medicamentos.
-- ¿Quién configura el producto? Técnicos y administradores encargados de configurar el sistema de supervisión y gestión del almacenamiento.
-
-*Entidades regulatorias (MINSA y redes de salud)*
-- ¿Quién compra el producto? Instituciones gubernamentales o entidades regulatorias encargadas de supervisar las normativas sanitarias de almacenamiento y distribución de medicamentos.
-- ¿Quién usa el producto? Entidades gubernamentales que monitorean el cumplimiento de las normativas en centros de salud y almacenes farmacéuticos.
-- ¿Quién configura el producto? Administradores de las redes de salud que supervisan y regulan el cumplimiento normativo a nivel nacional.
+- **Segmento 1:** personal operativo de almacenes farmacéuticos que consulta lecturas y participa en la atención de desviaciones.
+- **Segmento 2:** gestores farmacéuticos, administradores y responsables de las entidades usuarias que supervisan sedes y recuperan registros.
+- **Compra y configuración:** se propone que las organizaciones contraten el servicio y designen gestores y soporte para configurarlo; no se declara que exista una compra o contratación efectiva.
+- **Otras partes interesadas:** autoridades sanitarias como actores externos de supervisión y pacientes como beneficiarios indirectos, sin convertirlos en usuarios o clientes confirmados.
 
 **4. User Benefits**
 
-*Personal encargado de almacenes farmacéuticos*
-- ¿Por qué buscan nuestro producto? Necesitan una solución eficiente para monitorear las condiciones de almacenamiento y evitar la pérdida de productos.
-- ¿Qué beneficio obtienen? Reducción de la pérdida de medicamentos y mejora de la eficiencia operativa en la gestión de almacenes.
-- Cambio de comportamiento observable: El personal adoptará prácticas más diligentes y sistemáticas en el monitoreo ambiental, registrando y respondiendo oportunamente ante desviaciones.
-
-*Personal de salud (farmacéuticos, administradores hospitalarios)*
-- ¿Por qué buscan nuestro producto? Buscan una herramienta confiable para asegurar el correcto almacenamiento de medicamentos, respetando las normativas sanitarias.
-- ¿Qué beneficio obtienen? Aseguran condiciones óptimas de conservación, cumpliendo con las normativas y mejorando la seguridad de los pacientes.
-- Cambio de comportamiento observable: El personal usará el sistema para verificar condiciones ambientales en tiempo real, asegurando que los productos no se deterioren.
-
-*Entidades regulatorias (MINSA y redes de salud)*
-- ¿Por qué buscan nuestro producto? Necesitan garantizar que las normativas sanitarias se sigan de manera efectiva en centros de salud y almacenes farmacéuticos.
-- ¿Qué beneficio obtienen? Mejora del cumplimiento normativo a nivel nacional, con capacidad de auditar y verificar fácilmente las condiciones de almacenamiento.
-- Cambio de comportamiento observable: Las entidades podrán verificar y reportar el cumplimiento normativo en tiempo real, evitando sanciones y mejorando la supervisión.
-
-*Pacientes*
-- ¿Por qué buscan nuestro producto? Aunque no usan el producto directamente, se benefician indirectamente al recibir medicamentos almacenados y distribuidos bajo condiciones controladas.
-- ¿Qué beneficio obtienen? Garantía de que los medicamentos consumidos sean efectivos y seguros.
-- Cambio de comportamiento observable: Mayor confianza en la seguridad de los medicamentos que consumen.
+Para el personal operativo se espera facilitar la interpretación de lecturas y el registro de acciones. Para los gestores se espera facilitar la revisión multisede y la recuperación de historiales contextualizados. Los cambios observables propuestos son consultar la vigencia del dato, registrar una primera acción y completar solicitudes equivalentes de información. La conservación, la seguridad y el cumplimiento requieren además condiciones físicas y procedimientos profesionales; no se garantizan exclusivamente con software.
 
 **5. Solutions**
 
-- Plataforma web con dashboards para visualizar en tiempo real las condiciones ambientales (temperatura, humedad y exposición a la luz) de forma sencilla y continua.
-- Integración con sensores IoT para capturar y registrar en tiempo real las condiciones ambientales críticas de los almacenes farmacéuticos.
-- Sistema de alertas automáticas que notifique a los usuarios cuando las condiciones se desvíen de los parámetros establecidos.
-- Módulo de reportes y almacenamiento de datos históricos que facilite auditorías y el cumplimiento normativo.
-- Gestión centralizada para múltiples almacenes o sedes, con visibilidad completa y en tiempo real sobre toda la organización.
+Se proponen una interfaz web responsive, servicios de API, consulta de dispositivos y lecturas, estados con texto y color, alertas trazables, historial por sede y dispositivo y supervisión centralizada. Cada funcionalidad conserva el estado y evidencia de los capítulos V, VI y VIII. La integración con sensores físicos e inventarios externos requiere comprobación propia.
+
+El modelo de ingresos propuesto es una suscripción de la organización según su alcance de uso. Instalación, soporte y mantenimiento son componentes del modelo por evaluar, sin precios, ingresos ni contratos supuestos como resultados.
 
 **6. Hypotheses**
 
-- Creemos que la reducción del deterioro de medicamentos se logrará si el personal de almacenes detecta problemas antes de que afecten los medicamentos, mediante un sistema de monitoreo en tiempo real.
-- Creemos que la reducción del riesgo de deterioro se logrará si el personal recibe alertas automáticas ante condiciones críticas, reduciendo la falta de respuesta oportuna.
-- Creemos que la mejora del control y la eficiencia operativa se logrará si las entidades de salud centralizan la información de múltiples almacenes en una plataforma de monitoreo.
-- Creemos que la reducción de errores humanos y la mejora de la trazabilidad se lograrán si se digitalizan los registros de almacenamiento y se optimiza el seguimiento histórico.
-- Creemos que la adopción de la tecnología se logrará si el personal encuentra fácil de usar el sistema y reemplaza los métodos manuales mediante una interfaz intuitiva y accesible.
+Las cinco hipótesis del Canvas corresponden a 1.2.2.3: monitoreo e incidentes, alertas y primera respuesta, historial y preparación de evidencia, captura y concordancia de lecturas, y supervisión multisede y pérdidas. Se contrastan mediante las métricas y condiciones del capítulo VIII; la facilidad de uso no sustituye una medición de impacto de negocio.
 
 **7. What's the most important thing we need to learn first?**
 
-Primero necesitamos entender si el personal encargado de almacenes y las entidades de salud están dispuestos a adoptar una solución tecnológica para el monitoreo en tiempo real, así como identificar sus necesidades específicas y limitaciones en el uso de estas herramientas.
+Se necesita comprender si los usuarios pueden interpretar el estado y la vigencia de la información y si es viable capturar los datos requeridos por los experimentos. También deben examinarse las condiciones de adopción y contratación. Las brechas y dependencias se organizan como preguntas en 8.1, sin asumir evidencia que todavía no existe.
 
 **8. What's the least amount of work we need to do to learn the next most important thing?**
 
-Realizar entrevistas con personal de almacenes y profesionales de salud, además de pruebas de prototipos simples (mockups o dashboards básicos), para validar la utilidad del monitoreo en tiempo real y la aceptación del sistema. También se debe crear una landing page para obtener retroalimentación sobre el interés en la solución propuesta.
+Preparar recorridos acotados de consulta, atención e historial y revisar la disponibilidad de lecturas y registros, usando solo los datos necesarios y con autorización de los participantes. Las entrevistas y pruebas de tareas pueden orientar ajustes de comprensión; la calibración requiere mediciones de referencia y los efectos de negocio requieren sus propios pilotos y líneas base. El siguiente incremento debe responder al aprendizaje registrado, no únicamente a una funcionalidad solicitada.
 
+## 1.3. Segmentos objetivo
 
-### 1.3. Segmentos objetivo
+Se definen dos segmentos según sus tareas y responsabilidades en el dominio. Las características propuestas orientan el reclutamiento y deben contrastarse con participantes reales; las estadísticas de establecimientos describen el contexto de las organizaciones y no la edad, el sexo, el ingreso ni las preferencias de sus trabajadores.
 
-Los segmentos presentados en esta sección se derivan del análisis realizado en el Lean UX Process, donde se identificaron los principales grupos afectados por la problemática de conservación de medicamentos. A continuación, se detallan sus características demográficas, geográficas y organizacionales, así como información estadística relevante que sustenta la necesidad de la solución propuesta.
+**Segmento 1: Personal operativo de almacenes farmacéuticos**
 
-- **Segmento 1: Personal operativo de almacenes farmacéuticos**
+- **Descripción y tareas:** personal que consulta o registra condiciones de conservación, revisa dispositivos y participa en la comunicación o atención de desviaciones.
+- **Características ocupacionales:** operarios logísticos, técnicos de farmacia y responsables operativos de almacén. No se dispone de una distribución demográfica verificada para establecer un rango de edad o un nivel socioeconómico.
+- **Ámbito geográfico propuesto:** organizaciones participantes en el Perú. El reclutamiento depende de acceso autorizado; no se afirma una concentración de usuarios en una ciudad o distrito sin una fuente pertinente.
+- **Necesidades y preferencias por contrastar:** claridad de estados, reconocimiento de lecturas antiguas, continuidad entre turnos y facilidad de registro. La familiaridad con móviles y computadoras debe comprobarse, no presuponerse.
+- **Sustento estadístico y límite:** el diagnóstico del MINSA publicado en 2024 informa 97,13 % de capacidad instalada inadecuada en el primer nivel al cierre de diciembre de 2023 (Ministerio de Salud, 2024, sección 9.1.1). Este dato contextualiza las condiciones del sector; no cuantifica usuarios potenciales ni demuestra que el monitoreo resolverá una brecha física.
 
-  - **Descripción:**
-  Operarios, técnicos y responsables del almacenamiento de medicamentos en hospitales, clínicas y centros de distribución en el Perú, encargados directos de supervisar las condiciones en las que se conservan los productos farmacéuticos.
-  - **Características demográficas:**
-    - Edad: 25 – 50 años
-    - Sexo: Masculino y femenino
-    - Nivel socioeconómico: B y C
-    - Ocupación: Técnicos en farmacia, operarios logísticos, encargados de almacén
-  - **Características geográficas:**
-    - Ubicación: Lima Metropolitana y principales regiones del país
-    - Regiones: Concentración en centros logísticos estratégicos (ej. Lurín) y ciudades con mayor densidad de establecimientos de salud
-  - **Características psicográficas:**
-    - Uso constante de dispositivos móviles y computadoras en el entorno laboral
-    - Preocupación por evitar pérdidas económicas y sanciones por incumplimiento normativo
-    - Interés en herramientas simples que no requieran capacitación técnica extensa
-    - Valoración de la tecnología como apoyo para reducir la carga operativa manual
-  - **Sustento estadístico:**
-  Según el diagnóstico del sector salud del Ministerio de Salud, el 97.7 % de los establecimientos de salud del primer nivel de atención presenta capacidad instalada inadecuada, cifra que llega a 97.6 % en hospitales (MINSA, 2023). A esto se suma que la Contraloría General de la República ha detectado de forma recurrente ambientes de cadena de frío sin condiciones restringidas ni adecuadas en distintas regiones del país (Contraloría General de la República, 2026b), evidenciando la necesidad de herramientas que compensen estas brechas de infraestructura mediante monitoreo automatizado.
+**Segmento 2: Entidades de salud y gestores farmacéuticos**
 
-- **Segmento 2: Entidades de salud y gestores farmacéuticos (MINSA, hospitales y clínicas)**
+- **Descripción y tareas:** organizaciones y responsables que supervisan una o varias sedes, revisan condiciones y recuperan registros para controles internos o auditorías. Incluye gestores farmacéuticos, administradores y responsables de almacén como usuarios propuestos.
+- **Características organizacionales:** hospitales, clínicas, farmacias y organizaciones de distribución farmacéutica, públicas o privadas, con operaciones de conservación pertinentes. El tipo, tamaño y número de sedes del piloto deben documentarse al seleccionar participantes.
+- **Ámbito geográfico propuesto:** establecimientos de las organizaciones participantes en el Perú; el alcance del piloto no equivale a cobertura nacional.
+- **Diferenciación de roles:** la organización sería la contratante y sus gestores los usuarios. El MINSA y otras autoridades se consideran partes interesadas externas; no se presupone que contraten el sistema ni que tengan acceso operativo a él.
+- **Sustento estadístico y límite:** el cuadro de la sección 9.1.1 del diagnóstico de 2024 considera 9 063 establecimientos del primer nivel para el cierre de 2023 (Ministerio de Salud, 2024). Ese universo no incluye por sí solo a todos los tipos de organización del segmento ni permite estimar demanda, disposición a pagar o mercado alcanzable.
 
-  - **Descripción:**
-  Instituciones públicas y privadas responsables de la gestión, supervisión y distribución de medicamentos a nivel nacional, incluyendo el MINSA, hospitales, clínicas y centros de distribución.
-  - **Características organizacionales:**
-    - Tipo de entidad: Instituciones del sector salud, públicas y privadas
-    - Cobertura: Local, regional y nacional
-    - Ubicación: Principalmente zonas urbanas y centros logísticos
-    - Responsables: Químicos farmacéuticos, administradores, gestores logísticos
-  - **Sustento estadístico:**
-  El Perú cuenta con 24 839 IPRESS registradas, de las cuales el 62 % son privadas, e incluye 247 hospitales de segundo y tercer nivel de atención (MINSA, 2023). Asimismo, según el Repositorio Único Nacional de Información en Salud, a agosto de 2024 el 13.4 % de los establecimientos de salud públicos del país no alcanzaba el umbral mínimo de disponibilidad de medicamentos esenciales establecido por el MINSA (ComexPerú, 2024), lo que evidencia brechas en la gestión y trazabilidad que una plataforma de monitoreo centralizado podría contribuir a cerrar.
+**Criterio de uso de las fuentes:** los datos históricos conservan su año y ámbito; no se presentan como un censo actualizado a 2026. Las deficiencias de infraestructura y el caso de fiscalización motivan la investigación, pero no acreditan pérdidas específicas ni beneficios de KairoLabs. La caracterización se ampliará únicamente con fuentes y registros verificables, conservando la separación entre hechos, supuestos y resultados.
 
+**Referencias utilizadas en el capítulo**
 
-Como se observa en el gráfico, más del 95 % de los establecimientos de salud en cada categoría presenta condiciones de infraestructura inadecuadas, lo que evidencia una brecha estructural que compromete la conservación óptima de los medicamentos. Esta situación refuerza la necesidad de una solución tecnológica que permita compensar dichas limitaciones mediante monitoreo automatizado y trazabilidad en tiempo real.
+- Contraloría General de la República. (2025, 17 de noviembre). *Contraloría advierte inadecuado almacenamiento de medicamentos e historias clínicas en Hospital de Tingo María.* https://www.gob.pe/institucion/contraloria/noticias/1291073-contraloria-advierte-inadecuado-almacenamiento-de-medicamentos-e-historias-clinicas-en-hospital-de-tingo-maria
+- Gothelf, J. (2013). *Lean UX: Applying Lean Principles to Improve User Experience.* O'Reilly Media. https://www.oreilly.com/library/view/lean-ux/9781449366834/copyright.html
+- Ministerio de Salud. (2015). *Resolución Ministerial N.° 132-2015/MINSA: aprobación del Manual de Buenas Prácticas de Almacenamiento.* https://www.digemid.minsa.gob.pe/webDigemid/normas-legales/2015/resolucion-ministerial-n-132-2015-minsa/
+- Ministerio de Salud. (2024). *Diagnóstico de la situación de brechas de infraestructura o de acceso a servicios del sector Salud 2026–2028*, sección 9.1.1, tabla 6 (datos al cierre de diciembre de 2023). https://cdn.www.gob.pe/uploads/document/file/6799983/5887860-db-sector-salud-agosto-2024-vf.pdf?v=1724119883
