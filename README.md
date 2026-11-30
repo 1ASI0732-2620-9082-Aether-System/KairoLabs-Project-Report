@@ -10,7 +10,7 @@ Carrera de Ingeniería de Software
 
 **Sección / NRC: 9082**
 
-**Final Project Mid-term Documentation Report**
+**Final Project Documentation Report**
 
 # Informe Trabajo Final
 
@@ -42,10 +42,11 @@ Carrera de Ingeniería de Software
 
 | Versión | Fecha | Equipo | Cambios principales |
 | :---: | :---: | :---: | :---: |
-| 1.0 | 06/09/2026 | Aether System | Capítulos I–IV. |
-| 2.0 | 05/10/2026 | Aether System | Capítulo V y mejoras previas. |
-| 3.0 — AV2 | 13/11/2026 | Aether System | Capítulos VI–VII y mejoras previas. |
-| 4.0 — Trabajo Final | 25/11/2026 | Aether System | Consolidación de capítulos I–VIII, cierre del capítulo VIII y actualización del índice y presentación. |
+| 1.0 — TB1 (Sprint Review) | 06/09/2026 | Aether System | Avance de capítulos I–V: introducción, investigación, requisitos, diseño e implementación inicial; conclusiones, bibliografía y anexos preliminares. |
+| 2.0 — TP1 (Stage Review) | 05/10/2026 | Aether System | Actualización de capítulos III y V; avance de pruebas 6.1 y de CI, entrega y despliegue continuo 7.1–7.3; conclusiones, bibliografía y anexos. |
+| 3.0 — TB2 (Sprint Review) | 13/11/2026 | Aether System | Desarrollo de capítulos VI–VII y avance del VIII: planificación y diseño experimental (8.1–8.2), historias y backlog To-Be (8.3.1–8.3.2); mejoras de capítulos previos. |
+| 4.0 — TF1 (Release Review / Trabajo Final) | 25/11/2026 | Aether System | Consolidación de capítulos I–VIII; ciclo To-Be y validación (8.3), análisis (8.4), aprendizaje (8.5) y pre-lanzamiento (8.6); conclusiones, recomendaciones, Video About-the-Team, bibliografía y anexos, con los pendientes identificados en cada sección. |
+| 4.1 — TF1 (corrección documental) | 29/11/2026 | Aether System | Revisión documental de capítulos I, II y VI; conciliación de evidencia histórica y local; Student Outcome por TB1, TP1, TB2 y TF1 y corrección de este registro. |
 
 </div>
 
