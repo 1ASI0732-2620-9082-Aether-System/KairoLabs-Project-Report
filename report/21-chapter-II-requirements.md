@@ -30,10 +30,10 @@ Para delimitar el espacio competitivo de KairoLabs se identificaron tres competi
   </tr>
   <tr>
     <td colspan="2">Logo</td>
-    <td><img src="../assets/KairoLabs.png" alt="KairoLabs"/></td>
-    <td><img src="../assets/Sensitech.png" alt="Sensitech"/></td>
-    <td><img src="../assets/Monnit.jpg" alt="Monnit"/></td>
-    <td><img src="../assets/MOCREO.png" alt="MOCREO"/></td>
+    <td><img src="../assets/chapter-2/competitors/kairolabs.png" alt="KairoLabs"/></td>
+    <td><img src="../assets/chapter-2/competitors/sensitech.png" alt="Sensitech"/></td>
+    <td><img src="../assets/chapter-2/competitors/monnit.jpg" alt="Monnit"/></td>
+    <td><img src="../assets/chapter-2/competitors/mocreo.png" alt="MOCREO"/></td>
   </tr>
   <tr>
     <td rowspan="2">Perfil</td>
